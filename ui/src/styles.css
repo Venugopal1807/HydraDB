@@ -1,0 +1,508 @@
+/* Supply Chain Blast Radius — analysis console.
+ *
+ * House rules, so this does not drift back into a dashboard:
+ *
+ *   - No gradients, no shadows, no glows, no blur. Depth is expressed with
+ *     hairlines and two surface values, nothing else.
+ *   - Square corners. A 4px radius on a security verdict buys nothing.
+ *   - Colour is state, never decoration. red = exposed/vulnerable,
+ *     green = clean/fixed, amber = bounded/unknown, steel = "you selected
+ *     this". Nothing else is coloured.
+ *   - Sections are separated by rules and typography. A box is only drawn
+ *     when it holds a canvas (the DAG) or an out-of-band state (an error).
+ *   - Numbers that are analytical results are set large and tabular. Numbers
+ *     that are context stay at body size.
+ */
+
+:root {
+  --bg: #0b0e11;
+  --surface: #0f1317;
+  --surface-2: #131820;
+  --rule: #1f262d;
+  --rule-soft: #171d23;
+
+  --ink: #e3e7eb;
+  --ink-dim: #96a0aa;
+  --ink-faint: #66707a;
+
+  /* Semantic. Muted on purpose — these read as verdicts, not as neon. */
+  --red: #df5b52;
+  --red-edge: #55231f;
+  --red-wash: #1a1012;
+  --green: #4e9d57;
+  --green-edge: #22401f;
+  --amber: #c08a2a;
+  --amber-edge: #4a3712;
+  --steel: #7c9bbb;
+  --steel-edge: #2c3d4e;
+  --steel-wash: #141c25;
+
+  --mono: ui-monospace, "SF Mono", "JetBrains Mono", "Cascadia Mono",
+          Menlo, Consolas, monospace;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 13px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button { font: inherit; color: inherit; }
+
+code, .mono { font-family: var(--mono); }
+
+/* Every figure in this interface is a measurement. */
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+/* ═══════════════════════════════════════════════════════════ masthead */
+
+.app { display: flex; flex-direction: column; min-height: 100%; }
+
+.masthead { border-bottom: 1px solid var(--rule); background: var(--surface); }
+
+.brand {
+  display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap;
+  padding: 12px 20px 11px;
+}
+
+.brand h1 {
+  margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.055em;
+  text-transform: uppercase; white-space: nowrap;
+}
+
+.brand .tag {
+  color: var(--ink-dim); font-size: 12px; flex: 1 1 320px; min-width: 0;
+}
+
+.hydra {
+  display: flex; align-items: center; gap: 8px; font-size: 11px;
+  color: var(--ink-faint); font-family: var(--mono); white-space: nowrap;
+}
+.hydra .sq { width: 7px; height: 7px; flex: none; background: var(--green); }
+.hydra .sq.bad { background: var(--red); }
+.hydra .sq.stale { background: var(--amber); }
+.hydra b { color: var(--ink-dim); font-weight: 500; }
+/* A health reading taken at load must not keep asserting itself. */
+.hydra.stale, .hydra.stale b { color: var(--amber); }
+
+/* The advisory under analysis. This is the subject of the whole screen, so it
+   gets its own band rather than a card. */
+.advisory {
+  display: flex; align-items: stretch; flex-wrap: wrap;
+  border-top: 1px solid var(--rule-soft); background: var(--bg);
+}
+
+.adv {
+  display: flex; flex-direction: column; gap: 1px;
+  padding: 7px 20px 8px; border-right: 1px solid var(--rule-soft);
+}
+.adv .k {
+  font-size: 9.5px; letter-spacing: 0.13em; text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.adv .v { font-family: var(--mono); font-size: 12.5px; color: var(--ink); }
+.adv .v.sev { color: var(--amber); }
+.adv.wide { flex: 1; border-right: 0; }
+.adv.wide .v { font-family: var(--sans); color: var(--ink-dim); font-size: 12px; }
+.adv.wide .v b { color: var(--ink); font-weight: 600; }
+
+/* ═══════════════════════════════════════════════════════════ frame */
+
+.main {
+  flex: 1; display: grid; grid-template-columns: 312px minmax(0, 1fr);
+  align-items: start;
+}
+
+.rail {
+  border-right: 1px solid var(--rule);
+  position: sticky; top: 0; align-self: stretch; min-height: 100%;
+}
+
+.stage { padding: 0 20px 28px; min-width: 0; }
+
+@media (max-width: 1080px) {
+  .main { grid-template-columns: 1fr; }
+  .rail { position: static; border-right: 0; border-bottom: 1px solid var(--rule); }
+}
+
+/* ═══════════════════════════════════════════════════════════ sections */
+
+.sect { border-bottom: 1px solid var(--rule); }
+.stage > .sect { border-bottom: 0; }
+
+.sect-head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  gap: 12px; padding: 14px 0 7px; border-bottom: 1px solid var(--rule);
+  margin-bottom: 0;
+}
+.rail .sect-head { padding: 12px 14px 8px; border-bottom: 1px solid var(--rule); }
+
+.sect-title {
+  font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--ink-dim); font-weight: 700;
+}
+.sect-note {
+  font-size: 10.5px; color: var(--ink-faint); text-align: right;
+  letter-spacing: 0.04em;
+}
+
+/* ═══════════════════════════════════════════════════════════ root rail */
+
+.roots { display: flex; flex-direction: column; }
+
+/* Two hard column edges: identifier left, verdict right. Scanning down the
+   right edge answers "what is exposed" without reading a word. */
+.root {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 10px; align-items: baseline;
+  width: 100%; text-align: left; background: transparent; border: 0;
+  border-bottom: 1px solid var(--rule-soft);
+  border-left: 2px solid transparent;
+  padding: 9px 14px 9px 12px; cursor: pointer;
+}
+.root:hover { background: var(--surface); }
+.root.selected { background: var(--surface-2); border-left-color: var(--steel); }
+.root:focus-visible { outline: 1px solid var(--steel); outline-offset: -1px; }
+
+.root-coord {
+  font-family: var(--mono); font-size: 12.5px; color: var(--ink-dim);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.root.selected .root-coord { color: var(--ink); }
+
+.root-state {
+  font-size: 9.5px; font-weight: 700; letter-spacing: 0.11em;
+  text-transform: uppercase; white-space: nowrap;
+}
+.root-state.exposed { color: var(--red); }
+.root-state.clean { color: var(--green); }
+
+.root-count {
+  font-family: var(--mono); font-variant-numeric: tabular-nums;
+  font-size: 11px; color: var(--ink-faint); margin-top: 2px;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.root-conf {
+  font-size: 9.5px; letter-spacing: 0.09em; text-transform: uppercase;
+  color: var(--ink-faint); margin-top: 2px; white-space: nowrap;
+}
+.root-conf.bounded { color: var(--amber); }
+
+.tally {
+  padding: 9px 14px 12px; font-size: 11px; color: var(--ink-faint);
+  border-top: 1px solid var(--rule-soft);
+}
+.tally b { color: var(--ink-dim); font-weight: 600; }
+
+/* Cached figures shown during a live failure must not read as current. */
+.stale-note { color: var(--amber); }
+.stale-banner {
+  padding: 9px 14px 10px; font-size: 11px; line-height: 1.6;
+  color: var(--amber); background: #14100a;
+  border-bottom: 1px solid var(--amber-edge);
+}
+
+/* resolved versions ------------------------------------------------------ */
+
+.vers { display: flex; flex-direction: column; }
+.ver {
+  display: flex; align-items: baseline; justify-content: space-between;
+  gap: 10px; padding: 8px 14px; border-bottom: 1px solid var(--rule-soft);
+}
+.ver-coord { font-family: var(--mono); font-size: 12.5px; }
+.ver-state {
+  font-size: 9.5px; font-weight: 700; letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+.ver-state.vulnerable { color: var(--red); }
+.ver-state.fixed { color: var(--green); }
+.ver.vulnerable .ver-coord { color: var(--ink); }
+.ver.fixed .ver-coord { color: var(--ink-dim); }
+
+.note {
+  padding: 9px 14px 13px; font-size: 11px; line-height: 1.65;
+  color: var(--ink-faint);
+}
+.note strong { color: var(--ink-dim); font-weight: 600; }
+.note code { color: var(--ink-dim); }
+
+.provenance {
+  padding: 12px 14px 18px; font-size: 10.5px; line-height: 1.7;
+  color: var(--ink-faint); border-top: 1px solid var(--rule-soft);
+}
+
+/* ═══════════════════════════════════════════════════════════ verdict */
+
+/* The result block. One per screen, and the only place a status is set solid.*/
+.verdict {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px 24px; align-items: start;
+  padding: 16px 0 14px; border-bottom: 1px solid var(--rule);
+}
+
+.verdict-coord {
+  margin: 0; font-family: var(--mono); font-size: 17px; font-weight: 500;
+  letter-spacing: -0.01em; color: var(--ink); word-break: break-all;
+}
+.verdict-sub { font-size: 11px; color: var(--ink-faint); margin-top: 2px; }
+
+/* The count is the finding. It is large because it is the answer, and it is
+   printed verbatim from the backend label so a bound can never lose its
+   "at least". */
+.verdict-count {
+  margin-top: 11px; font-family: var(--mono);
+  font-variant-numeric: tabular-nums; font-size: 26px; line-height: 1.15;
+  letter-spacing: -0.02em; color: var(--ink);
+}
+.verdict-count.clean { color: var(--green); }
+.verdict-to {
+  font-family: var(--mono); font-size: 12.5px; color: var(--ink-dim);
+  margin-top: 3px; word-break: break-all;
+}
+.verdict-split {
+  margin-top: 7px; font-size: 11.5px; color: var(--ink-faint);
+  font-variant-numeric: tabular-nums;
+}
+/* Scope qualifier on a bounded split. Amber, because it is the same class of
+   caveat as LOWER BOUND itself. */
+.verdict-split .scope { color: var(--amber); }
+
+.verdict-right { text-align: right; display: flex; flex-direction: column;
+  align-items: flex-end; gap: 9px; }
+
+.state {
+  display: inline-block; padding: 3px 9px 4px; font-size: 11px;
+  font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase;
+  white-space: nowrap;
+}
+.state.exposed { background: var(--red); color: #140a09; }
+.state.clean { background: var(--green); color: #08130a; }
+
+.conf { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
+.conf-label {
+  font-size: 10.5px; font-weight: 700; letter-spacing: 0.13em;
+  text-transform: uppercase; color: var(--ink-dim);
+}
+.conf-label.bounded { color: var(--amber); }
+.conf-note {
+  font-size: 10.5px; color: var(--ink-faint); max-width: 30ch;
+  line-height: 1.5;
+}
+
+/* ═══════════════════════════════════════════════════════════ findings */
+
+/* Aligned label column, hairline rows. No boxes: these are annotations on the
+   result above them, not four more cards. */
+.findings { display: flex; flex-direction: column; }
+.finding {
+  display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 14px;
+  padding: 9px 0; border-bottom: 1px solid var(--rule-soft);
+  font-size: 12.5px; line-height: 1.6;
+}
+.finding:last-child { border-bottom: 0; }
+.finding-k {
+  font-size: 9.5px; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--ink-faint); padding-top: 3px;
+}
+.finding.alert .finding-k { color: var(--red); }
+.finding.bound .finding-k { color: var(--amber); }
+.finding-v { color: var(--ink-dim); }
+.finding-v strong { color: var(--ink); font-weight: 600; }
+.finding-v code { color: var(--ink-dim); font-size: 12px; }
+
+@media (max-width: 700px) {
+  .finding { grid-template-columns: minmax(0, 1fr); gap: 3px; }
+}
+
+/* ═══════════════════════════════════════════════════════════ graph */
+
+/* The one framed surface in the interface: it is a canvas, so it gets edges. */
+.graph-wrap {
+  border: 1px solid var(--rule); background: var(--surface);
+  overflow-x: auto; margin-top: 12px;
+}
+.graph-wrap svg { display: block; }
+.graph-hint {
+  font-size: 10.5px; color: var(--ink-faint); margin-top: 7px;
+}
+
+.ruler { fill: var(--ink-faint); font-family: var(--mono); font-size: 9px;
+  letter-spacing: 0.08em; }
+.ruler-rule { stroke: var(--rule); stroke-width: 1; }
+
+.gnode rect {
+  fill: var(--surface-2); stroke: var(--rule); stroke-width: 1;
+}
+.gnode .nm { fill: var(--ink-dim); font-family: var(--mono); }
+.gnode .vs { fill: var(--ink-faint); font-family: var(--mono); }
+
+.gnode.root rect { fill: #161c24; stroke: #33414f; }
+.gnode.root .nm { fill: var(--ink); }
+
+.gnode.target rect { fill: var(--red-wash); stroke: var(--red-edge); stroke-width: 1.5; }
+.gnode.target .nm { fill: var(--red); }
+.gnode.target .vs { fill: var(--red); opacity: .8; }
+.gnode .flag {
+  fill: var(--red); font-family: var(--mono); font-size: 7.5px;
+  letter-spacing: 0.14em;
+}
+
+.gnode.on rect { stroke: var(--steel); fill: var(--steel-wash); }
+.gnode.on .nm { fill: var(--ink); }
+.gnode.target.on rect { stroke: var(--red); fill: #20100f; }
+.gnode.dim { opacity: .26; }
+
+.gedge { fill: none; stroke: #3b4753; stroke-width: 1.2; }
+/* The root's own edge to the target: the direct dependency. */
+.gedge.direct { stroke: #6d4340; stroke-dasharray: 5 3; }
+.gedge.on { stroke: var(--steel); stroke-width: 2; stroke-dasharray: none; }
+.gedge.dim { opacity: .18; }
+
+.gedge-label {
+  fill: #8d5b56; font-family: var(--mono); font-size: 8px;
+  letter-spacing: 0.14em; text-anchor: middle;
+}
+.gedge-label.on { fill: var(--steel); }
+.gedge-label.dim { opacity: .18; }
+
+/* ═══════════════════════════════════════════════════════════ paths */
+
+.paths { display: flex; flex-direction: column; }
+
+.path-row {
+  display: grid; grid-template-columns: 26px 96px minmax(0, 1fr);
+  column-gap: 12px; align-items: baseline;
+  width: 100%; text-align: left; background: transparent; border: 0;
+  border-bottom: 1px solid var(--rule-soft);
+  border-left: 2px solid transparent;
+  padding: 8px 10px 8px 8px; cursor: pointer;
+}
+.path-row:hover { background: var(--surface); }
+.path-row.selected { background: var(--surface-2); border-left-color: var(--steel); }
+.path-row:focus-visible { outline: 1px solid var(--steel); outline-offset: -1px; }
+
+.path-idx {
+  font-family: var(--mono); font-variant-numeric: tabular-nums;
+  font-size: 11px; color: var(--ink-faint);
+}
+.path-kind {
+  font-size: 9.5px; font-weight: 700; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--ink-faint); white-space: nowrap;
+}
+.path-kind.direct { color: var(--amber); }
+.path-kind .hops {
+  display: block; font-weight: 400; letter-spacing: 0.06em;
+  color: var(--ink-faint); font-variant-numeric: tabular-nums;
+}
+
+.path-chain {
+  font-family: var(--mono); font-size: 12px; line-height: 1.65;
+  color: var(--ink-faint); word-break: break-word;
+}
+.path-chain .sep { color: #3a4550; margin: 0 6px; }
+.path-chain .root-node { color: var(--ink-dim); }
+.path-chain .vuln { color: var(--red); }
+
+/* The selected path opens into the hop hierarchy. Dense list, deep detail on
+   demand — the indentation is only worth its vertical cost for one path. */
+.path-tree {
+  grid-column: 3; margin: 6px 0 3px; font-family: var(--mono);
+  font-size: 12px; line-height: 1.55; color: var(--ink-dim);
+}
+.path-tree .hop { display: block; white-space: pre; overflow-x: auto; }
+.path-tree .stem { color: #3a4550; }
+.path-tree .vuln { color: var(--red); }
+.path-tree .root-node { color: var(--ink); }
+
+@media (max-width: 700px) {
+  .path-row { grid-template-columns: 26px minmax(0, 1fr); }
+  .path-kind { grid-column: 2; }
+  .path-chain { grid-column: 2; }
+  .path-tree { grid-column: 2; }
+}
+
+.more {
+  background: transparent; border: 0; border-bottom: 1px solid var(--rule-soft);
+  color: var(--ink-faint); font-size: 11px; padding: 9px 10px;
+  cursor: pointer; text-align: left; width: 100%; font-family: var(--mono);
+}
+.more:hover { color: var(--ink-dim); background: var(--surface); }
+.more:focus-visible { outline: 1px solid var(--steel); outline-offset: -1px; }
+
+/* ═══════════════════════════════════════════════════════════ states */
+
+/* Negative control: a real, load-bearing result. Green, stated plainly, with
+   the reason it is not merely "we did not look". */
+.neg { padding: 16px 0 4px; font-size: 12.5px; color: var(--ink-dim);
+  line-height: 1.7; max-width: 92ch; }
+.neg .lead { color: var(--green); font-weight: 600; font-size: 13px;
+  letter-spacing: 0.02em; }
+.neg code { color: var(--ink-dim); }
+
+/* A failed traversal is unknown, never clean. Amber, boxed, deliberately not
+   shaped like a result. */
+.unavailable {
+  border: 1px solid var(--amber-edge); background: #14100a;
+  padding: 15px 16px; margin-top: 16px; max-width: 92ch;
+}
+.unavailable .lead {
+  color: var(--amber); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 8px;
+}
+.unavailable p { margin: 0 0 11px; font-size: 12.5px; line-height: 1.7;
+  color: var(--ink-dim); }
+.unavailable strong { color: var(--ink); font-family: var(--mono);
+  font-weight: 400; }
+.unavailable pre {
+  font-family: var(--mono); font-size: 11px; color: var(--ink-faint);
+  white-space: pre-wrap; margin: 0 0 12px; padding: 8px 10px;
+  background: var(--bg); border: 1px solid var(--rule);
+}
+.retry {
+  background: transparent; border: 1px solid var(--rule); color: var(--ink-dim);
+  font-size: 11px; letter-spacing: 0.09em; text-transform: uppercase;
+  padding: 6px 14px; cursor: pointer;
+}
+.retry:hover { border-color: var(--ink-faint); color: var(--ink); }
+.retry:focus-visible { outline: 1px solid var(--steel); outline-offset: 1px; }
+
+.footnote {
+  margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--rule-soft);
+  font-size: 10.5px; color: var(--ink-faint); line-height: 1.75;
+  max-width: 108ch;
+}
+.footnote code { color: var(--ink-dim); }
+
+/* API unreachable — same visual grammar as the in-page failure state. */
+.error {
+  margin: 48px 20px; max-width: 660px;
+  border: 1px solid var(--red-edge); background: var(--red-wash);
+  padding: 18px 20px;
+}
+.error .lead {
+  color: var(--red); font-size: 11px; font-weight: 700; letter-spacing: 0.14em;
+  text-transform: uppercase; margin-bottom: 9px;
+}
+.error h2 { margin: 0 0 8px; font-size: 15px; font-weight: 600; }
+.error p { margin: 0 0 12px; font-size: 12.5px; color: var(--ink-dim);
+  line-height: 1.7; }
+.error pre {
+  font-family: var(--mono); font-size: 11.5px; white-space: pre-wrap;
+  color: var(--ink-faint); margin: 0 0 10px; padding: 9px 11px;
+  background: var(--bg); border: 1px solid var(--rule);
+}
+
+.loading {
+  padding: 44px 20px; color: var(--ink-faint); font-family: var(--mono);
+  font-size: 12px; letter-spacing: 0.04em;
+}
