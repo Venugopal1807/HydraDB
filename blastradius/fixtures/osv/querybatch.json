@@ -1,0 +1,46 @@
+{
+ "advisory_id": "GHSA-952p-6rrq-rcjv",
+ "batches": [
+  {
+   "queries": [
+    [
+     "micromatch",
+     "3.1.10"
+    ],
+    [
+     "micromatch",
+     "4.0.8"
+    ]
+   ],
+   "response": {
+    "results": [
+     {
+      "vulns": [
+       {
+        "id": "GHSA-952p-6rrq-rcjv",
+        "modified": "2026-02-04T02:36:06.044487Z"
+       }
+      ]
+     },
+     {}
+    ]
+   }
+  }
+ ],
+ "verdicts": {
+  "micromatch@3.1.10": {
+   "affected_by_advisory": true,
+   "name": "micromatch",
+   "osv_ids": [
+    "GHSA-952p-6rrq-rcjv"
+   ],
+   "version": "3.1.10"
+  },
+  "micromatch@4.0.8": {
+   "affected_by_advisory": false,
+   "name": "micromatch",
+   "osv_ids": [],
+   "version": "4.0.8"
+  }
+ }
+}

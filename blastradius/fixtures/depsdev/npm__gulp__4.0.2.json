@@ -1,0 +1,6217 @@
+{
+ "edges": [
+  {
+   "fromNode": 0,
+   "requirement": "^5.0.3",
+   "toNode": 1
+  },
+  {
+   "fromNode": 0,
+   "requirement": "^2.2.0",
+   "toNode": 2
+  },
+  {
+   "fromNode": 0,
+   "requirement": "^1.2.1",
+   "toNode": 3
+  },
+  {
+   "fromNode": 0,
+   "requirement": "^3.0.0",
+   "toNode": 4
+  },
+  {
+   "fromNode": 1,
+   "requirement": "^2.0.0",
+   "toNode": 5
+  },
+  {
+   "fromNode": 1,
+   "requirement": "^1.2.0",
+   "toNode": 6
+  },
+  {
+   "fromNode": 1,
+   "requirement": "^2.0.0",
+   "toNode": 7
+  },
+  {
+   "fromNode": 1,
+   "requirement": "^1.0.0",
+   "toNode": 8
+  },
+  {
+   "fromNode": 1,
+   "requirement": "^1.0.0",
+   "toNode": 9
+  },
+  {
+   "fromNode": 1,
+   "requirement": "^3.0.0",
+   "toNode": 10
+  },
+  {
+   "fromNode": 1,
+   "requirement": "^1.1.0",
+   "toNode": 11
+  },
+  {
+   "fromNode": 2,
+   "requirement": "^1.0.1",
+   "toNode": 12
+  },
+  {
+   "fromNode": 2,
+   "requirement": "^1.0.0",
+   "toNode": 13
+  },
+  {
+   "fromNode": 2,
+   "requirement": "^1.0.0",
+   "toNode": 14
+  },
+  {
+   "fromNode": 2,
+   "requirement": "^1.1.3",
+   "toNode": 15
+  },
+  {
+   "fromNode": 2,
+   "requirement": "^1.6.0",
+   "toNode": 16
+  },
+  {
+   "fromNode": 2,
+   "requirement": "^2.0.1",
+   "toNode": 17
+  },
+  {
+   "fromNode": 2,
+   "requirement": "^1.3.2",
+   "toNode": 18
+  },
+  {
+   "fromNode": 2,
+   "requirement": "^1.0.0",
+   "toNode": 19
+  },
+  {
+   "fromNode": 2,
+   "requirement": "^1.4.0",
+   "toNode": 20
+  },
+  {
+   "fromNode": 2,
+   "requirement": "^3.0.1",
+   "toNode": 21
+  },
+  {
+   "fromNode": 2,
+   "requirement": "^3.1.0",
+   "toNode": 22
+  },
+  {
+   "fromNode": 2,
+   "requirement": "^2.0.0",
+   "toNode": 23
+  },
+  {
+   "fromNode": 2,
+   "requirement": "^1.0.0",
+   "toNode": 24
+  },
+  {
+   "fromNode": 2,
+   "requirement": "^1.0.0",
+   "toNode": 25
+  },
+  {
+   "fromNode": 2,
+   "requirement": "^1.0.0",
+   "toNode": 26
+  },
+  {
+   "fromNode": 2,
+   "requirement": "^1.1.0",
+   "toNode": 27
+  },
+  {
+   "fromNode": 2,
+   "requirement": "^3.2.0",
+   "toNode": 28
+  },
+  {
+   "fromNode": 2,
+   "requirement": "^7.1.0",
+   "toNode": 29
+  },
+  {
+   "fromNode": 3,
+   "requirement": "^1.0.0",
+   "toNode": 11
+  },
+  {
+   "fromNode": 3,
+   "requirement": "^1.0.1",
+   "toNode": 30
+  },
+  {
+   "fromNode": 3,
+   "requirement": "^2.0.0",
+   "toNode": 31
+  },
+  {
+   "fromNode": 3,
+   "requirement": "^1.0.0",
+   "toNode": 32
+  },
+  {
+   "fromNode": 3,
+   "requirement": "^1.0.0",
+   "toNode": 33
+  },
+  {
+   "fromNode": 3,
+   "requirement": "^2.0.1",
+   "toNode": 34
+  },
+  {
+   "fromNode": 3,
+   "requirement": "^1.0.0",
+   "toNode": 35
+  },
+  {
+   "fromNode": 3,
+   "requirement": "^1.1.0",
+   "toNode": 36
+  },
+  {
+   "fromNode": 3,
+   "requirement": "^1.0.0",
+   "toNode": 37
+  },
+  {
+   "fromNode": 3,
+   "requirement": "^1.0.0",
+   "toNode": 38
+  },
+  {
+   "fromNode": 4,
+   "requirement": "^1.0.0",
+   "toNode": 39
+  },
+  {
+   "fromNode": 4,
+   "requirement": "^6.1.0",
+   "toNode": 40
+  },
+  {
+   "fromNode": 4,
+   "requirement": "^4.0.0",
+   "toNode": 41
+  },
+  {
+   "fromNode": 4,
+   "requirement": "^1.0.0",
+   "toNode": 42
+  },
+  {
+   "fromNode": 4,
+   "requirement": "^1.0.0",
+   "toNode": 43
+  },
+  {
+   "fromNode": 4,
+   "requirement": "^1.0.0",
+   "toNode": 44
+  },
+  {
+   "fromNode": 4,
+   "requirement": "^4.0.4",
+   "toNode": 45
+  },
+  {
+   "fromNode": 4,
+   "requirement": "^1.3.5",
+   "toNode": 46
+  },
+  {
+   "fromNode": 4,
+   "requirement": "^2.3.3",
+   "toNode": 47
+  },
+  {
+   "fromNode": 4,
+   "requirement": "^3.0.0",
+   "toNode": 48
+  },
+  {
+   "fromNode": 4,
+   "requirement": "^1.2.0",
+   "toNode": 49
+  },
+  {
+   "fromNode": 4,
+   "requirement": "^1.1.0",
+   "toNode": 50
+  },
+  {
+   "fromNode": 4,
+   "requirement": "^2.0.0",
+   "toNode": 51
+  },
+  {
+   "fromNode": 4,
+   "requirement": "^2.0.0",
+   "toNode": 52
+  },
+  {
+   "fromNode": 4,
+   "requirement": "^3.0.0",
+   "toNode": 53
+  },
+  {
+   "fromNode": 4,
+   "requirement": "^2.0.0",
+   "toNode": 54
+  },
+  {
+   "fromNode": 4,
+   "requirement": "^1.1.0",
+   "toNode": 55
+  },
+  {
+   "fromNode": 5,
+   "requirement": "^3.1.4",
+   "toNode": 56
+  },
+  {
+   "fromNode": 5,
+   "requirement": "^2.1.1",
+   "toNode": 57
+  },
+  {
+   "fromNode": 6,
+   "requirement": "^1.1.0",
+   "toNode": 58
+  },
+  {
+   "fromNode": 6,
+   "requirement": "^1.3.2",
+   "toNode": 59
+  },
+  {
+   "fromNode": 6,
+   "requirement": "^2.0.0",
+   "toNode": 60
+  },
+  {
+   "fromNode": 6,
+   "requirement": "^1.0.1",
+   "toNode": 61
+  },
+  {
+   "fromNode": 7,
+   "requirement": "^2.0.0",
+   "toNode": 5
+  },
+  {
+   "fromNode": 7,
+   "requirement": "^3.0.0",
+   "toNode": 10
+  },
+  {
+   "fromNode": 7,
+   "requirement": "^1.0.1",
+   "toNode": 62
+  },
+  {
+   "fromNode": 7,
+   "requirement": "^2.3.2",
+   "toNode": 63
+  },
+  {
+   "fromNode": 7,
+   "requirement": "^1.2.7",
+   "toNode": 64
+  },
+  {
+   "fromNode": 7,
+   "requirement": "^3.1.0",
+   "toNode": 65
+  },
+  {
+   "fromNode": 7,
+   "requirement": "^2.0.3",
+   "toNode": 66
+  },
+  {
+   "fromNode": 7,
+   "requirement": "^1.0.0",
+   "toNode": 67
+  },
+  {
+   "fromNode": 7,
+   "requirement": "^4.0.0",
+   "toNode": 68
+  },
+  {
+   "fromNode": 7,
+   "requirement": "^1.0.0",
+   "toNode": 69
+  },
+  {
+   "fromNode": 7,
+   "requirement": "^2.2.1",
+   "toNode": 70
+  },
+  {
+   "fromNode": 7,
+   "requirement": "^1.1.1",
+   "toNode": 71
+  },
+  {
+   "fromNode": 11,
+   "requirement": "^3.0.0",
+   "toNode": 21
+  },
+  {
+   "fromNode": 11,
+   "requirement": "^1.0.1",
+   "toNode": 72
+  },
+  {
+   "fromNode": 11,
+   "requirement": "^1.0.0",
+   "toNode": 73
+  },
+  {
+   "fromNode": 11,
+   "requirement": "^1.0.0",
+   "toNode": 74
+  },
+  {
+   "fromNode": 12,
+   "requirement": "^0.1.0",
+   "toNode": 75
+  },
+  {
+   "fromNode": 14,
+   "requirement": "^1.0.0",
+   "toNode": 76
+  },
+  {
+   "fromNode": 14,
+   "requirement": "^2.0.6",
+   "toNode": 77
+  },
+  {
+   "fromNode": 14,
+   "requirement": "^5.0.2",
+   "toNode": 78
+  },
+  {
+   "fromNode": 16,
+   "requirement": "^2.2.2",
+   "toNode": 47
+  },
+  {
+   "fromNode": 16,
+   "requirement": "^2.0.3",
+   "toNode": 66
+  },
+  {
+   "fromNode": 16,
+   "requirement": "^1.0.0",
+   "toNode": 79
+  },
+  {
+   "fromNode": 16,
+   "requirement": "^0.0.6",
+   "toNode": 80
+  },
+  {
+   "fromNode": 17,
+   "requirement": "^1.3.2",
+   "toNode": 81
+  },
+  {
+   "fromNode": 17,
+   "requirement": "^5.0.0",
+   "toNode": 82
+  },
+  {
+   "fromNode": 18,
+   "requirement": "^1.1.3",
+   "toNode": 15
+  },
+  {
+   "fromNode": 18,
+   "requirement": "^0.1.1",
+   "toNode": 83
+  },
+  {
+   "fromNode": 18,
+   "requirement": "^1.0.0",
+   "toNode": 84
+  },
+  {
+   "fromNode": 18,
+   "requirement": "^1.0.0",
+   "toNode": 85
+  },
+  {
+   "fromNode": 19,
+   "requirement": "^1.0.0",
+   "toNode": 86
+  },
+  {
+   "fromNode": 22,
+   "requirement": "^3.0.0",
+   "toNode": 87
+  },
+  {
+   "fromNode": 22,
+   "requirement": "^3.0.0",
+   "toNode": 88
+  },
+  {
+   "fromNode": 22,
+   "requirement": "^1.0.1",
+   "toNode": 89
+  },
+  {
+   "fromNode": 22,
+   "requirement": "^1.0.0",
+   "toNode": 90
+  },
+  {
+   "fromNode": 22,
+   "requirement": "^2.0.4",
+   "toNode": 91
+  },
+  {
+   "fromNode": 22,
+   "requirement": "^1.0.0",
+   "toNode": 92
+  },
+  {
+   "fromNode": 22,
+   "requirement": "^0.6.2",
+   "toNode": 93
+  },
+  {
+   "fromNode": 22,
+   "requirement": "^1.1.7",
+   "toNode": 94
+  },
+  {
+   "fromNode": 23,
+   "requirement": "^3.0.4",
+   "toNode": 56
+  },
+  {
+   "fromNode": 23,
+   "requirement": "^1.4.0",
+   "toNode": 94
+  },
+  {
+   "fromNode": 23,
+   "requirement": "^2.0.0",
+   "toNode": 95
+  },
+  {
+   "fromNode": 23,
+   "requirement": "0.0.10",
+   "toNode": 96
+  },
+  {
+   "fromNode": 26,
+   "requirement": "^1.0.1",
+   "toNode": 97
+  },
+  {
+   "fromNode": 26,
+   "requirement": "^1.0.0",
+   "toNode": 98
+  },
+  {
+   "fromNode": 26,
+   "requirement": "^1.1.0",
+   "toNode": 99
+  },
+  {
+   "fromNode": 27,
+   "requirement": "^1.5.0",
+   "toNode": 100
+  },
+  {
+   "fromNode": 28,
+   "requirement": "^1.0.1",
+   "toNode": 97
+  },
+  {
+   "fromNode": 29,
+   "requirement": "^3.0.0",
+   "toNode": 101
+  },
+  {
+   "fromNode": 29,
+   "requirement": "^3.2.0",
+   "toNode": 102
+  },
+  {
+   "fromNode": 29,
+   "requirement": "^1.1.1",
+   "toNode": 103
+  },
+  {
+   "fromNode": 29,
+   "requirement": "^1.0.1",
+   "toNode": 104
+  },
+  {
+   "fromNode": 29,
+   "requirement": "^1.4.0",
+   "toNode": 105
+  },
+  {
+   "fromNode": 29,
+   "requirement": "^1.0.1",
+   "toNode": 106
+  },
+  {
+   "fromNode": 29,
+   "requirement": "^2.1.1",
+   "toNode": 107
+  },
+  {
+   "fromNode": 29,
+   "requirement": "^1.0.1",
+   "toNode": 108
+  },
+  {
+   "fromNode": 29,
+   "requirement": "^2.0.0",
+   "toNode": 109
+  },
+  {
+   "fromNode": 29,
+   "requirement": "^1.0.2",
+   "toNode": 110
+  },
+  {
+   "fromNode": 29,
+   "requirement": "^1.0.0",
+   "toNode": 111
+  },
+  {
+   "fromNode": 29,
+   "requirement": "^3.2.1",
+   "toNode": 112
+  },
+  {
+   "fromNode": 29,
+   "requirement": "^5.0.1",
+   "toNode": 113
+  },
+  {
+   "fromNode": 31,
+   "requirement": "^1.0.0",
+   "toNode": 114
+  },
+  {
+   "fromNode": 32,
+   "requirement": "^1.2.2",
+   "toNode": 6
+  },
+  {
+   "fromNode": 32,
+   "requirement": "^1.0.1",
+   "toNode": 30
+  },
+  {
+   "fromNode": 32,
+   "requirement": "^2.0.0",
+   "toNode": 31
+  },
+  {
+   "fromNode": 32,
+   "requirement": "^1.0.0",
+   "toNode": 72
+  },
+  {
+   "fromNode": 32,
+   "requirement": "^1.1.1",
+   "toNode": 115
+  },
+  {
+   "fromNode": 32,
+   "requirement": "^1.0.0",
+   "toNode": 116
+  },
+  {
+   "fromNode": 32,
+   "requirement": "^1.1.1",
+   "toNode": 117
+  },
+  {
+   "fromNode": 32,
+   "requirement": "^1.0.0",
+   "toNode": 118
+  },
+  {
+   "fromNode": 32,
+   "requirement": "^2.0.0",
+   "toNode": 119
+  },
+  {
+   "fromNode": 33,
+   "requirement": "^2.0.2",
+   "toNode": 31
+  },
+  {
+   "fromNode": 33,
+   "requirement": "^1.0.0",
+   "toNode": 74
+  },
+  {
+   "fromNode": 33,
+   "requirement": "^1.0.0",
+   "toNode": 114
+  },
+  {
+   "fromNode": 34,
+   "requirement": "1",
+   "toNode": 120
+  },
+  {
+   "fromNode": 34,
+   "requirement": "^0.10.46",
+   "toNode": 121
+  },
+  {
+   "fromNode": 34,
+   "requirement": "^2.0.3",
+   "toNode": 122
+  },
+  {
+   "fromNode": 34,
+   "requirement": "^3.1.1",
+   "toNode": 123
+  },
+  {
+   "fromNode": 36,
+   "requirement": "^2.0.1",
+   "toNode": 34
+  },
+  {
+   "fromNode": 36,
+   "requirement": "^2.0.0",
+   "toNode": 124
+  },
+  {
+   "fromNode": 37,
+   "requirement": "^1.0.0",
+   "toNode": 74
+  },
+  {
+   "fromNode": 37,
+   "requirement": "^1.0.0",
+   "toNode": 114
+  },
+  {
+   "fromNode": 39,
+   "requirement": "^4.1.11",
+   "toNode": 41
+  },
+  {
+   "fromNode": 39,
+   "requirement": "^2.0.3",
+   "toNode": 51
+  },
+  {
+   "fromNode": 40,
+   "requirement": "^1.0.0",
+   "toNode": 8
+  },
+  {
+   "fromNode": 40,
+   "requirement": "^1.3.5",
+   "toNode": 46
+  },
+  {
+   "fromNode": 40,
+   "requirement": "^2.1.5",
+   "toNode": 47
+  },
+  {
+   "fromNode": 40,
+   "requirement": "^3.1.0",
+   "toNode": 65
+  },
+  {
+   "fromNode": 40,
+   "requirement": "^3.0.0",
+   "toNode": 87
+  },
+  {
+   "fromNode": 40,
+   "requirement": "^1.0.1",
+   "toNode": 99
+  },
+  {
+   "fromNode": 40,
+   "requirement": "^7.1.1",
+   "toNode": 125
+  },
+  {
+   "fromNode": 40,
+   "requirement": "^1.0.0",
+   "toNode": 126
+  },
+  {
+   "fromNode": 40,
+   "requirement": "^2.0.0",
+   "toNode": 127
+  },
+  {
+   "fromNode": 40,
+   "requirement": "^2.0.2",
+   "toNode": 128
+  },
+  {
+   "fromNode": 43,
+   "requirement": "^2.0.5",
+   "toNode": 47
+  },
+  {
+   "fromNode": 44,
+   "requirement": "^1.0.2",
+   "toNode": 129
+  },
+  {
+   "fromNode": 45,
+   "requirement": "^1.0.8",
+   "toNode": 130
+  },
+  {
+   "fromNode": 45,
+   "requirement": "^1.0.3",
+   "toNode": 131
+  },
+  {
+   "fromNode": 45,
+   "requirement": "^1.2.1",
+   "toNode": 132
+  },
+  {
+   "fromNode": 45,
+   "requirement": "^1.0.0",
+   "toNode": 133
+  },
+  {
+   "fromNode": 45,
+   "requirement": "^1.1.0",
+   "toNode": 134
+  },
+  {
+   "fromNode": 45,
+   "requirement": "^1.1.1",
+   "toNode": 135
+  },
+  {
+   "fromNode": 46,
+   "requirement": "^2.0.3",
+   "toNode": 66
+  },
+  {
+   "fromNode": 46,
+   "requirement": "^3.6.0",
+   "toNode": 136
+  },
+  {
+   "fromNode": 46,
+   "requirement": "^2.0.0",
+   "toNode": 137
+  },
+  {
+   "fromNode": 47,
+   "requirement": "~2.0.0",
+   "toNode": 60
+  },
+  {
+   "fromNode": 47,
+   "requirement": "~2.0.3",
+   "toNode": 66
+  },
+  {
+   "fromNode": 47,
+   "requirement": "~1.0.0",
+   "toNode": 138
+  },
+  {
+   "fromNode": 47,
+   "requirement": "~1.0.0",
+   "toNode": 139
+  },
+  {
+   "fromNode": 47,
+   "requirement": "~5.1.1",
+   "toNode": 140
+  },
+  {
+   "fromNode": 47,
+   "requirement": "~1.1.1",
+   "toNode": 141
+  },
+  {
+   "fromNode": 47,
+   "requirement": "~1.0.1",
+   "toNode": 142
+  },
+  {
+   "fromNode": 48,
+   "requirement": "^1.1.5",
+   "toNode": 143
+  },
+  {
+   "fromNode": 48,
+   "requirement": "^0.2.1",
+   "toNode": 144
+  },
+  {
+   "fromNode": 49,
+   "requirement": "^3.0.0",
+   "toNode": 48
+  },
+  {
+   "fromNode": 49,
+   "requirement": "^2.0.3",
+   "toNode": 51
+  },
+  {
+   "fromNode": 49,
+   "requirement": "^5.1.0",
+   "toNode": 140
+  },
+  {
+   "fromNode": 50,
+   "requirement": "^3.0.0",
+   "toNode": 53
+  },
+  {
+   "fromNode": 51,
+   "requirement": "~2.3.6",
+   "toNode": 47
+  },
+  {
+   "fromNode": 51,
+   "requirement": "~4.0.1",
+   "toNode": 145
+  },
+  {
+   "fromNode": 52,
+   "requirement": "^2.0.3",
+   "toNode": 51
+  },
+  {
+   "fromNode": 54,
+   "requirement": "^1.0.1",
+   "toNode": 99
+  },
+  {
+   "fromNode": 54,
+   "requirement": "^2.1.1",
+   "toNode": 146
+  },
+  {
+   "fromNode": 54,
+   "requirement": "^1.0.0",
+   "toNode": 147
+  },
+  {
+   "fromNode": 54,
+   "requirement": "^1.0.0",
+   "toNode": 148
+  },
+  {
+   "fromNode": 54,
+   "requirement": "^1.0.0",
+   "toNode": 149
+  },
+  {
+   "fromNode": 54,
+   "requirement": "^1.0.0",
+   "toNode": 150
+  },
+  {
+   "fromNode": 55,
+   "requirement": "^4.1.6",
+   "toNode": 41
+  },
+  {
+   "fromNode": 55,
+   "requirement": "^3.0.0",
+   "toNode": 48
+  },
+  {
+   "fromNode": 55,
+   "requirement": "^2.0.0",
+   "toNode": 54
+  },
+  {
+   "fromNode": 55,
+   "requirement": "^2.0.0",
+   "toNode": 119
+  },
+  {
+   "fromNode": 55,
+   "requirement": "^1.0.2",
+   "toNode": 151
+  },
+  {
+   "fromNode": 55,
+   "requirement": "^1.5.0",
+   "toNode": 152
+  },
+  {
+   "fromNode": 55,
+   "requirement": "^2.1.1",
+   "toNode": 153
+  },
+  {
+   "fromNode": 56,
+   "requirement": "^2.3.1",
+   "toNode": 63
+  },
+  {
+   "fromNode": 56,
+   "requirement": "^4.0.0",
+   "toNode": 154
+  },
+  {
+   "fromNode": 56,
+   "requirement": "^0.3.2",
+   "toNode": 155
+  },
+  {
+   "fromNode": 56,
+   "requirement": "^2.0.2",
+   "toNode": 156
+  },
+  {
+   "fromNode": 56,
+   "requirement": "^3.0.2",
+   "toNode": 157
+  },
+  {
+   "fromNode": 56,
+   "requirement": "^2.0.4",
+   "toNode": 158
+  },
+  {
+   "fromNode": 56,
+   "requirement": "^0.2.1",
+   "toNode": 159
+  },
+  {
+   "fromNode": 56,
+   "requirement": "^6.0.2",
+   "toNode": 160
+  },
+  {
+   "fromNode": 56,
+   "requirement": "^1.2.9",
+   "toNode": 161
+  },
+  {
+   "fromNode": 56,
+   "requirement": "^1.3.0",
+   "toNode": 162
+  },
+  {
+   "fromNode": 56,
+   "requirement": "^1.0.0",
+   "toNode": 163
+  },
+  {
+   "fromNode": 56,
+   "requirement": "^0.8.1",
+   "toNode": 164
+  },
+  {
+   "fromNode": 56,
+   "requirement": "^3.0.2",
+   "toNode": 165
+  },
+  {
+   "fromNode": 57,
+   "requirement": "^1.0.1",
+   "toNode": 99
+  },
+  {
+   "fromNode": 58,
+   "requirement": "^1.4.0",
+   "toNode": 59
+  },
+  {
+   "fromNode": 59,
+   "requirement": "1",
+   "toNode": 166
+  },
+  {
+   "fromNode": 63,
+   "requirement": "^3.0.1",
+   "toNode": 21
+  },
+  {
+   "fromNode": 63,
+   "requirement": "^1.1.0",
+   "toNode": 30
+  },
+  {
+   "fromNode": 63,
+   "requirement": "^0.3.2",
+   "toNode": 155
+  },
+  {
+   "fromNode": 63,
+   "requirement": "^0.8.1",
+   "toNode": 164
+  },
+  {
+   "fromNode": 63,
+   "requirement": "^3.0.1",
+   "toNode": 165
+  },
+  {
+   "fromNode": 63,
+   "requirement": "^2.0.1",
+   "toNode": 167
+  },
+  {
+   "fromNode": 63,
+   "requirement": "^4.0.0",
+   "toNode": 168
+  },
+  {
+   "fromNode": 63,
+   "requirement": "^1.1.2",
+   "toNode": 169
+  },
+  {
+   "fromNode": 63,
+   "requirement": "^2.0.1",
+   "toNode": 170
+  },
+  {
+   "fromNode": 63,
+   "requirement": "^3.0.2",
+   "toNode": 171
+  },
+  {
+   "fromNode": 64,
+   "requirement": "^1.5.0",
+   "toNode": 172
+  },
+  {
+   "fromNode": 64,
+   "requirement": "^2.12.1",
+   "toNode": 173
+  },
+  {
+   "fromNode": 65,
+   "requirement": "^3.1.0",
+   "toNode": 174
+  },
+  {
+   "fromNode": 65,
+   "requirement": "^1.0.0",
+   "toNode": 175
+  },
+  {
+   "fromNode": 67,
+   "requirement": "^1.0.0",
+   "toNode": 176
+  },
+  {
+   "fromNode": 68,
+   "requirement": "^2.1.1",
+   "toNode": 177
+  },
+  {
+   "fromNode": 70,
+   "requirement": "^4.1.11",
+   "toNode": 41
+  },
+  {
+   "fromNode": 70,
+   "requirement": "^2.0.2",
+   "toNode": 47
+  },
+  {
+   "fromNode": 70,
+   "requirement": "^3.1.10",
+   "toNode": 56
+  },
+  {
+   "fromNode": 74,
+   "requirement": "^1.0.1",
+   "toNode": 178
+  },
+  {
+   "fromNode": 76,
+   "requirement": "^5.0.2",
+   "toNode": 179
+  },
+  {
+   "fromNode": 81,
+   "requirement": "^1.1.0",
+   "toNode": 11
+  },
+  {
+   "fromNode": 81,
+   "requirement": "^2.0.1",
+   "toNode": 91
+  },
+  {
+   "fromNode": 83,
+   "requirement": "0.1.0",
+   "toNode": 75
+  },
+  {
+   "fromNode": 86,
+   "requirement": "^1.0.0",
+   "toNode": 180
+  },
+  {
+   "fromNode": 88,
+   "requirement": "^3.0.4",
+   "toNode": 56
+  },
+  {
+   "fromNode": 88,
+   "requirement": "^4.0.0",
+   "toNode": 68
+  },
+  {
+   "fromNode": 88,
+   "requirement": "^1.0.0",
+   "toNode": 181
+  },
+  {
+   "fromNode": 88,
+   "requirement": "^1.0.1",
+   "toNode": 182
+  },
+  {
+   "fromNode": 89,
+   "requirement": "^1.1.0",
+   "toNode": 11
+  },
+  {
+   "fromNode": 89,
+   "requirement": "^2.0.3",
+   "toNode": 91
+  },
+  {
+   "fromNode": 89,
+   "requirement": "^1.2.0",
+   "toNode": 162
+  },
+  {
+   "fromNode": 89,
+   "requirement": "^2.0.2",
+   "toNode": 183
+  },
+  {
+   "fromNode": 89,
+   "requirement": "^1.0.1",
+   "toNode": 184
+  },
+  {
+   "fromNode": 91,
+   "requirement": "^3.0.1",
+   "toNode": 21
+  },
+  {
+   "fromNode": 92,
+   "requirement": "^1.0.0",
+   "toNode": 74
+  },
+  {
+   "fromNode": 92,
+   "requirement": "^1.0.0",
+   "toNode": 114
+  },
+  {
+   "fromNode": 93,
+   "requirement": "^1.1.6",
+   "toNode": 94
+  },
+  {
+   "fromNode": 94,
+   "requirement": "^1.3.0",
+   "toNode": 185
+  },
+  {
+   "fromNode": 94,
+   "requirement": "^2.16.1",
+   "toNode": 186
+  },
+  {
+   "fromNode": 94,
+   "requirement": "^1.0.7",
+   "toNode": 187
+  },
+  {
+   "fromNode": 94,
+   "requirement": "^1.0.0",
+   "toNode": 188
+  },
+  {
+   "fromNode": 95,
+   "requirement": "^3.0.4",
+   "toNode": 56
+  },
+  {
+   "fromNode": 95,
+   "requirement": "^1.0.0",
+   "toNode": 181
+  },
+  {
+   "fromNode": 95,
+   "requirement": "^1.0.1",
+   "toNode": 182
+  },
+  {
+   "fromNode": 95,
+   "requirement": "^3.1.0",
+   "toNode": 189
+  },
+  {
+   "fromNode": 97,
+   "requirement": "^1.0.0",
+   "toNode": 190
+  },
+  {
+   "fromNode": 98,
+   "requirement": "^1.0.0",
+   "toNode": 191
+  },
+  {
+   "fromNode": 98,
+   "requirement": "^1.0.1",
+   "toNode": 192
+  },
+  {
+   "fromNode": 100,
+   "requirement": "^2.0.1",
+   "toNode": 122
+  },
+  {
+   "fromNode": 100,
+   "requirement": "^3.1.1",
+   "toNode": 123
+  },
+  {
+   "fromNode": 102,
+   "requirement": "^1.0.1",
+   "toNode": 110
+  },
+  {
+   "fromNode": 102,
+   "requirement": "^3.0.1",
+   "toNode": 193
+  },
+  {
+   "fromNode": 102,
+   "requirement": "^2.0.0",
+   "toNode": 194
+  },
+  {
+   "fromNode": 105,
+   "requirement": "^1.0.0",
+   "toNode": 195
+  },
+  {
+   "fromNode": 106,
+   "requirement": "^1.0.0",
+   "toNode": 196
+  },
+  {
+   "fromNode": 106,
+   "requirement": "^1.0.0",
+   "toNode": 197
+  },
+  {
+   "fromNode": 110,
+   "requirement": "^3.0.0",
+   "toNode": 193
+  },
+  {
+   "fromNode": 110,
+   "requirement": "^1.0.0",
+   "toNode": 198
+  },
+  {
+   "fromNode": 110,
+   "requirement": "^1.0.0",
+   "toNode": 199
+  },
+  {
+   "fromNode": 113,
+   "requirement": "^4.1.0",
+   "toNode": 45
+  },
+  {
+   "fromNode": 113,
+   "requirement": "^3.0.0",
+   "toNode": 101
+  },
+  {
+   "fromNode": 114,
+   "requirement": "^6.0.2",
+   "toNode": 160
+  },
+  {
+   "fromNode": 115,
+   "requirement": "^1.0.0",
+   "toNode": 114
+  },
+  {
+   "fromNode": 116,
+   "requirement": "^1.0.0",
+   "toNode": 73
+  },
+  {
+   "fromNode": 116,
+   "requirement": "^4.0.0",
+   "toNode": 200
+  },
+  {
+   "fromNode": 117,
+   "requirement": "^4.0.0",
+   "toNode": 201
+  },
+  {
+   "fromNode": 118,
+   "requirement": "^1.2.2",
+   "toNode": 6
+  },
+  {
+   "fromNode": 119,
+   "requirement": "^1.3.2",
+   "toNode": 59
+  },
+  {
+   "fromNode": 120,
+   "requirement": "^0.10.64",
+   "toNode": 121
+  },
+  {
+   "fromNode": 120,
+   "requirement": "^2.7.2",
+   "toNode": 202
+  },
+  {
+   "fromNode": 121,
+   "requirement": "^2.0.3",
+   "toNode": 122
+  },
+  {
+   "fromNode": 121,
+   "requirement": "^3.1.3",
+   "toNode": 123
+  },
+  {
+   "fromNode": 121,
+   "requirement": "^2.0.1",
+   "toNode": 203
+  },
+  {
+   "fromNode": 121,
+   "requirement": "^1.1.0",
+   "toNode": 204
+  },
+  {
+   "fromNode": 122,
+   "requirement": "1",
+   "toNode": 120
+  },
+  {
+   "fromNode": 122,
+   "requirement": "^0.10.35",
+   "toNode": 121
+  },
+  {
+   "fromNode": 122,
+   "requirement": "^3.1.1",
+   "toNode": 123
+  },
+  {
+   "fromNode": 123,
+   "requirement": "^1.0.2",
+   "toNode": 120
+  },
+  {
+   "fromNode": 123,
+   "requirement": "^1.7.0",
+   "toNode": 205
+  },
+  {
+   "fromNode": 125,
+   "requirement": "^1.3.0",
+   "toNode": 59
+  },
+  {
+   "fromNode": 125,
+   "requirement": "2",
+   "toNode": 66
+  },
+  {
+   "fromNode": 125,
+   "requirement": "^1.0.0",
+   "toNode": 69
+  },
+  {
+   "fromNode": 125,
+   "requirement": "^1.0.0",
+   "toNode": 206
+  },
+  {
+   "fromNode": 125,
+   "requirement": "^1.0.4",
+   "toNode": 207
+  },
+  {
+   "fromNode": 125,
+   "requirement": "^3.1.1",
+   "toNode": 208
+  },
+  {
+   "fromNode": 126,
+   "requirement": "^2.0.1",
+   "toNode": 47
+  },
+  {
+   "fromNode": 127,
+   "requirement": "^1.0.0",
+   "toNode": 8
+  },
+  {
+   "fromNode": 127,
+   "requirement": "^1.0.0",
+   "toNode": 98
+  },
+  {
+   "fromNode": 128,
+   "requirement": "^1.0.1",
+   "toNode": 209
+  },
+  {
+   "fromNode": 128,
+   "requirement": "3.0.0",
+   "toNode": 210
+  },
+  {
+   "fromNode": 129,
+   "requirement": "^2.3.6",
+   "toNode": 47
+  },
+  {
+   "fromNode": 129,
+   "requirement": "^2.0.3",
+   "toNode": 66
+  },
+  {
+   "fromNode": 130,
+   "requirement": "^1.0.2",
+   "toNode": 211
+  },
+  {
+   "fromNode": 130,
+   "requirement": "^1.0.1",
+   "toNode": 212
+  },
+  {
+   "fromNode": 130,
+   "requirement": "^1.3.0",
+   "toNode": 213
+  },
+  {
+   "fromNode": 130,
+   "requirement": "^1.2.2",
+   "toNode": 214
+  },
+  {
+   "fromNode": 131,
+   "requirement": "^1.0.2",
+   "toNode": 211
+  },
+  {
+   "fromNode": 131,
+   "requirement": "^1.3.0",
+   "toNode": 213
+  },
+  {
+   "fromNode": 132,
+   "requirement": "^1.1.1",
+   "toNode": 135
+  },
+  {
+   "fromNode": 132,
+   "requirement": "^1.0.1",
+   "toNode": 215
+  },
+  {
+   "fromNode": 132,
+   "requirement": "^1.0.0",
+   "toNode": 216
+  },
+  {
+   "fromNode": 133,
+   "requirement": "^1.3.0",
+   "toNode": 185
+  },
+  {
+   "fromNode": 136,
+   "requirement": "^2.0.0",
+   "toNode": 47
+  },
+  {
+   "fromNode": 136,
+   "requirement": "^1.0.0",
+   "toNode": 58
+  },
+  {
+   "fromNode": 136,
+   "requirement": "^2.0.1",
+   "toNode": 66
+  },
+  {
+   "fromNode": 136,
+   "requirement": "^1.0.0",
+   "toNode": 217
+  },
+  {
+   "fromNode": 137,
+   "requirement": "^1.1.0",
+   "toNode": 58
+  },
+  {
+   "fromNode": 137,
+   "requirement": "^1.3.1",
+   "toNode": 59
+  },
+  {
+   "fromNode": 141,
+   "requirement": "~5.1.0",
+   "toNode": 140
+  },
+  {
+   "fromNode": 149,
+   "requirement": "^2.3.5",
+   "toNode": 47
+  },
+  {
+   "fromNode": 149,
+   "requirement": "^2.0.0",
+   "toNode": 60
+  },
+  {
+   "fromNode": 149,
+   "requirement": "^2.0.1",
+   "toNode": 66
+  },
+  {
+   "fromNode": 151,
+   "requirement": "^1.0.0",
+   "toNode": 218
+  },
+  {
+   "fromNode": 153,
+   "requirement": "^1.0.1",
+   "toNode": 99
+  },
+  {
+   "fromNode": 156,
+   "requirement": "^3.0.1",
+   "toNode": 21
+  },
+  {
+   "fromNode": 156,
+   "requirement": "^1.0.2",
+   "toNode": 219
+  },
+  {
+   "fromNode": 157,
+   "requirement": "^1.0.0",
+   "toNode": 220
+  },
+  {
+   "fromNode": 157,
+   "requirement": "^1.0.1",
+   "toNode": 221
+  },
+  {
+   "fromNode": 158,
+   "requirement": "^0.3.2",
+   "toNode": 155
+  },
+  {
+   "fromNode": 158,
+   "requirement": "^0.2.1",
+   "toNode": 159
+  },
+  {
+   "fromNode": 158,
+   "requirement": "^1.0.0",
+   "toNode": 163
+  },
+  {
+   "fromNode": 158,
+   "requirement": "^0.8.1",
+   "toNode": 164
+  },
+  {
+   "fromNode": 158,
+   "requirement": "^3.0.1",
+   "toNode": 165
+  },
+  {
+   "fromNode": 158,
+   "requirement": "^1.0.0",
+   "toNode": 222
+  },
+  {
+   "fromNode": 158,
+   "requirement": "^2.1.4",
+   "toNode": 223
+  },
+  {
+   "fromNode": 158,
+   "requirement": "^2.0.1",
+   "toNode": 224
+  },
+  {
+   "fromNode": 159,
+   "requirement": "^0.2.2",
+   "toNode": 225
+  },
+  {
+   "fromNode": 161,
+   "requirement": "^4.0.0",
+   "toNode": 154
+  },
+  {
+   "fromNode": 161,
+   "requirement": "^0.3.2",
+   "toNode": 155
+  },
+  {
+   "fromNode": 161,
+   "requirement": "^2.0.2",
+   "toNode": 156
+  },
+  {
+   "fromNode": 161,
+   "requirement": "^3.0.2",
+   "toNode": 157
+  },
+  {
+   "fromNode": 161,
+   "requirement": "^0.2.1",
+   "toNode": 159
+  },
+  {
+   "fromNode": 161,
+   "requirement": "^6.0.2",
+   "toNode": 160
+  },
+  {
+   "fromNode": 161,
+   "requirement": "^1.3.0",
+   "toNode": 162
+  },
+  {
+   "fromNode": 161,
+   "requirement": "^1.0.0",
+   "toNode": 163
+  },
+  {
+   "fromNode": 161,
+   "requirement": "^0.8.1",
+   "toNode": 164
+  },
+  {
+   "fromNode": 161,
+   "requirement": "^3.0.1",
+   "toNode": 165
+  },
+  {
+   "fromNode": 161,
+   "requirement": "^1.0.2",
+   "toNode": 192
+  },
+  {
+   "fromNode": 162,
+   "requirement": "^3.0.1",
+   "toNode": 21
+  },
+  {
+   "fromNode": 163,
+   "requirement": "^3.0.2",
+   "toNode": 157
+  },
+  {
+   "fromNode": 163,
+   "requirement": "^1.1.0",
+   "toNode": 226
+  },
+  {
+   "fromNode": 164,
+   "requirement": "^0.2.2",
+   "toNode": 225
+  },
+  {
+   "fromNode": 164,
+   "requirement": "^0.11.1",
+   "toNode": 227
+  },
+  {
+   "fromNode": 164,
+   "requirement": "^2.2.0",
+   "toNode": 228
+  },
+  {
+   "fromNode": 164,
+   "requirement": "^0.2.5",
+   "toNode": 229
+  },
+  {
+   "fromNode": 164,
+   "requirement": "^2.0.1",
+   "toNode": 230
+  },
+  {
+   "fromNode": 164,
+   "requirement": "^0.5.6",
+   "toNode": 231
+  },
+  {
+   "fromNode": 164,
+   "requirement": "^0.5.0",
+   "toNode": 232
+  },
+  {
+   "fromNode": 164,
+   "requirement": "^3.1.0",
+   "toNode": 233
+  },
+  {
+   "fromNode": 165,
+   "requirement": "^2.0.2",
+   "toNode": 156
+  },
+  {
+   "fromNode": 165,
+   "requirement": "^3.0.2",
+   "toNode": 157
+  },
+  {
+   "fromNode": 165,
+   "requirement": "^1.0.2",
+   "toNode": 163
+  },
+  {
+   "fromNode": 165,
+   "requirement": "^1.1.0",
+   "toNode": 226
+  },
+  {
+   "fromNode": 167,
+   "requirement": "^0.1.0",
+   "toNode": 234
+  },
+  {
+   "fromNode": 168,
+   "requirement": "^2.0.1",
+   "toNode": 235
+  },
+  {
+   "fromNode": 168,
+   "requirement": "^3.0.0",
+   "toNode": 236
+  },
+  {
+   "fromNode": 168,
+   "requirement": "^1.6.1",
+   "toNode": 237
+  },
+  {
+   "fromNode": 168,
+   "requirement": "^2.1.0",
+   "toNode": 238
+  },
+  {
+   "fromNode": 170,
+   "requirement": "^3.0.0",
+   "toNode": 21
+  },
+  {
+   "fromNode": 170,
+   "requirement": "^1.0.0",
+   "toNode": 239
+  },
+  {
+   "fromNode": 170,
+   "requirement": "^3.0.1",
+   "toNode": 240
+  },
+  {
+   "fromNode": 171,
+   "requirement": "^3.0.0",
+   "toNode": 157
+  },
+  {
+   "fromNode": 172,
+   "requirement": "1.0.0",
+   "toNode": 241
+  },
+  {
+   "fromNode": 174,
+   "requirement": "^2.1.0",
+   "toNode": 177
+  },
+  {
+   "fromNode": 182,
+   "requirement": "^2.0.0",
+   "toNode": 183
+  },
+  {
+   "fromNode": 182,
+   "requirement": "^1.0.0",
+   "toNode": 242
+  },
+  {
+   "fromNode": 183,
+   "requirement": "^1.0.1",
+   "toNode": 97
+  },
+  {
+   "fromNode": 184,
+   "requirement": "^1.0.0",
+   "toNode": 98
+  },
+  {
+   "fromNode": 184,
+   "requirement": "^0.2.0",
+   "toNode": 225
+  },
+  {
+   "fromNode": 184,
+   "requirement": "^0.1.1",
+   "toNode": 243
+  },
+  {
+   "fromNode": 186,
+   "requirement": "^2.0.3",
+   "toNode": 244
+  },
+  {
+   "fromNode": 189,
+   "requirement": "^2.1.0",
+   "toNode": 177
+  },
+  {
+   "fromNode": 191,
+   "requirement": "^1.0.0",
+   "toNode": 245
+  },
+  {
+   "fromNode": 193,
+   "requirement": "^2.0.0",
+   "toNode": 246
+  },
+  {
+   "fromNode": 194,
+   "requirement": "^1.0.1",
+   "toNode": 110
+  },
+  {
+   "fromNode": 194,
+   "requirement": "^3.0.1",
+   "toNode": 193
+  },
+  {
+   "fromNode": 195,
+   "requirement": "^1.0.0",
+   "toNode": 247
+  },
+  {
+   "fromNode": 196,
+   "requirement": "^2.0.0",
+   "toNode": 248
+  },
+  {
+   "fromNode": 196,
+   "requirement": "^2.0.0",
+   "toNode": 249
+  },
+  {
+   "fromNode": 197,
+   "requirement": "^1.0.0",
+   "toNode": 250
+  },
+  {
+   "fromNode": 197,
+   "requirement": "^2.3.2",
+   "toNode": 251
+  },
+  {
+   "fromNode": 197,
+   "requirement": "^1.0.0",
+   "toNode": 252
+  },
+  {
+   "fromNode": 199,
+   "requirement": "^1.0.0",
+   "toNode": 253
+  },
+  {
+   "fromNode": 203,
+   "requirement": "^1.0.1",
+   "toNode": 120
+  },
+  {
+   "fromNode": 203,
+   "requirement": "^0.10.62",
+   "toNode": 121
+  },
+  {
+   "fromNode": 203,
+   "requirement": "^2.7.2",
+   "toNode": 202
+  },
+  {
+   "fromNode": 203,
+   "requirement": "^0.3.5",
+   "toNode": 254
+  },
+  {
+   "fromNode": 205,
+   "requirement": "^2.7.2",
+   "toNode": 202
+  },
+  {
+   "fromNode": 207,
+   "requirement": "^1.3.0",
+   "toNode": 59
+  },
+  {
+   "fromNode": 207,
+   "requirement": "1",
+   "toNode": 166
+  },
+  {
+   "fromNode": 208,
+   "requirement": "^1.1.7",
+   "toNode": 255
+  },
+  {
+   "fromNode": 210,
+   "requirement": "~2.0.0",
+   "toNode": 51
+  },
+  {
+   "fromNode": 210,
+   "requirement": "~4.0.0",
+   "toNode": 145
+  },
+  {
+   "fromNode": 211,
+   "requirement": "^1.3.0",
+   "toNode": 185
+  },
+  {
+   "fromNode": 211,
+   "requirement": "^1.1.2",
+   "toNode": 256
+  },
+  {
+   "fromNode": 213,
+   "requirement": "^1.1.1",
+   "toNode": 133
+  },
+  {
+   "fromNode": 213,
+   "requirement": "^1.1.0",
+   "toNode": 134
+  },
+  {
+   "fromNode": 213,
+   "requirement": "^1.3.0",
+   "toNode": 185
+  },
+  {
+   "fromNode": 213,
+   "requirement": "^1.0.2",
+   "toNode": 211
+  },
+  {
+   "fromNode": 213,
+   "requirement": "^1.0.1",
+   "toNode": 212
+  },
+  {
+   "fromNode": 213,
+   "requirement": "^2.0.2",
+   "toNode": 244
+  },
+  {
+   "fromNode": 213,
+   "requirement": "^1.1.2",
+   "toNode": 256
+  },
+  {
+   "fromNode": 213,
+   "requirement": "^1.0.0",
+   "toNode": 257
+  },
+  {
+   "fromNode": 213,
+   "requirement": "^1.0.0",
+   "toNode": 258
+  },
+  {
+   "fromNode": 213,
+   "requirement": "^2.0.0",
+   "toNode": 259
+  },
+  {
+   "fromNode": 213,
+   "requirement": "^1.0.1",
+   "toNode": 260
+  },
+  {
+   "fromNode": 213,
+   "requirement": "^1.2.0",
+   "toNode": 261
+  },
+  {
+   "fromNode": 213,
+   "requirement": "^1.1.0",
+   "toNode": 262
+  },
+  {
+   "fromNode": 214,
+   "requirement": "^1.3.0",
+   "toNode": 185
+  },
+  {
+   "fromNode": 214,
+   "requirement": "^1.2.4",
+   "toNode": 213
+  },
+  {
+   "fromNode": 214,
+   "requirement": "^1.1.4",
+   "toNode": 215
+  },
+  {
+   "fromNode": 214,
+   "requirement": "^1.0.2",
+   "toNode": 216
+  },
+  {
+   "fromNode": 214,
+   "requirement": "^1.1.2",
+   "toNode": 256
+  },
+  {
+   "fromNode": 214,
+   "requirement": "^1.0.1",
+   "toNode": 261
+  },
+  {
+   "fromNode": 215,
+   "requirement": "^1.3.0",
+   "toNode": 185
+  },
+  {
+   "fromNode": 215,
+   "requirement": "^1.0.0",
+   "toNode": 212
+  },
+  {
+   "fromNode": 215,
+   "requirement": "^1.0.1",
+   "toNode": 261
+  },
+  {
+   "fromNode": 216,
+   "requirement": "^1.0.0",
+   "toNode": 212
+  },
+  {
+   "fromNode": 219,
+   "requirement": "^1.0.2",
+   "toNode": 263
+  },
+  {
+   "fromNode": 219,
+   "requirement": "^1.0.1",
+   "toNode": 264
+  },
+  {
+   "fromNode": 221,
+   "requirement": "^2.0.4",
+   "toNode": 91
+  },
+  {
+   "fromNode": 222,
+   "requirement": "^1.0.0",
+   "toNode": 265
+  },
+  {
+   "fromNode": 223,
+   "requirement": "^1.0.0",
+   "toNode": 163
+  },
+  {
+   "fromNode": 223,
+   "requirement": "^0.8.1",
+   "toNode": 164
+  },
+  {
+   "fromNode": 223,
+   "requirement": "^3.0.1",
+   "toNode": 165
+  },
+  {
+   "fromNode": 223,
+   "requirement": "^2.3.3",
+   "toNode": 228
+  },
+  {
+   "fromNode": 223,
+   "requirement": "^0.2.5",
+   "toNode": 266
+  },
+  {
+   "fromNode": 223,
+   "requirement": "^2.0.1",
+   "toNode": 267
+  },
+  {
+   "fromNode": 223,
+   "requirement": "^0.1.0",
+   "toNode": 268
+  },
+  {
+   "fromNode": 224,
+   "requirement": "^0.1.0",
+   "toNode": 234
+  },
+  {
+   "fromNode": 226,
+   "requirement": "~0.1.10",
+   "toNode": 269
+  },
+  {
+   "fromNode": 227,
+   "requirement": "^3.0.1",
+   "toNode": 21
+  },
+  {
+   "fromNode": 227,
+   "requirement": "^1.0.1",
+   "toNode": 270
+  },
+  {
+   "fromNode": 227,
+   "requirement": "^0.3.5",
+   "toNode": 271
+  },
+  {
+   "fromNode": 227,
+   "requirement": "^1.2.1",
+   "toNode": 272
+  },
+  {
+   "fromNode": 227,
+   "requirement": "^1.0.0",
+   "toNode": 273
+  },
+  {
+   "fromNode": 227,
+   "requirement": "^1.2.0",
+   "toNode": 274
+  },
+  {
+   "fromNode": 227,
+   "requirement": "^0.1.1",
+   "toNode": 275
+  },
+  {
+   "fromNode": 228,
+   "requirement": "2.0.0",
+   "toNode": 276
+  },
+  {
+   "fromNode": 229,
+   "requirement": "^0.1.0",
+   "toNode": 277
+  },
+  {
+   "fromNode": 230,
+   "requirement": "^0.1.0",
+   "toNode": 234
+  },
+  {
+   "fromNode": 232,
+   "requirement": "^2.1.2",
+   "toNode": 278
+  },
+  {
+   "fromNode": 232,
+   "requirement": "^0.2.0",
+   "toNode": 279
+  },
+  {
+   "fromNode": 232,
+   "requirement": "^0.2.1",
+   "toNode": 280
+  },
+  {
+   "fromNode": 232,
+   "requirement": "^0.4.0",
+   "toNode": 281
+  },
+  {
+   "fromNode": 232,
+   "requirement": "^0.1.0",
+   "toNode": 282
+  },
+  {
+   "fromNode": 235,
+   "requirement": "^0.1.0",
+   "toNode": 234
+  },
+  {
+   "fromNode": 236,
+   "requirement": "^3.0.2",
+   "toNode": 283
+  },
+  {
+   "fromNode": 238,
+   "requirement": "^3.0.0",
+   "toNode": 236
+  },
+  {
+   "fromNode": 238,
+   "requirement": "^1.6.1",
+   "toNode": 237
+  },
+  {
+   "fromNode": 239,
+   "requirement": "^1.0.0",
+   "toNode": 284
+  },
+  {
+   "fromNode": 240,
+   "requirement": "^3.2.0",
+   "toNode": 285
+  },
+  {
+   "fromNode": 242,
+   "requirement": "^1.0.0",
+   "toNode": 182
+  },
+  {
+   "fromNode": 242,
+   "requirement": "^1.0.1",
+   "toNode": 192
+  },
+  {
+   "fromNode": 242,
+   "requirement": "^1.0.1",
+   "toNode": 286
+  },
+  {
+   "fromNode": 243,
+   "requirement": "^0.1.0",
+   "toNode": 287
+  },
+  {
+   "fromNode": 244,
+   "requirement": "^1.1.2",
+   "toNode": 256
+  },
+  {
+   "fromNode": 245,
+   "requirement": "^0.1.2",
+   "toNode": 288
+  },
+  {
+   "fromNode": 248,
+   "requirement": "^2.0.0",
+   "toNode": 249
+  },
+  {
+   "fromNode": 249,
+   "requirement": "^2.0.0",
+   "toNode": 289
+  },
+  {
+   "fromNode": 250,
+   "requirement": "^4.1.2",
+   "toNode": 41
+  },
+  {
+   "fromNode": 250,
+   "requirement": "^2.0.0",
+   "toNode": 249
+  },
+  {
+   "fromNode": 250,
+   "requirement": "^2.2.0",
+   "toNode": 290
+  },
+  {
+   "fromNode": 250,
+   "requirement": "^2.0.0",
+   "toNode": 291
+  },
+  {
+   "fromNode": 250,
+   "requirement": "^2.0.0",
+   "toNode": 292
+  },
+  {
+   "fromNode": 251,
+   "requirement": "^1.10.0",
+   "toNode": 94
+  },
+  {
+   "fromNode": 251,
+   "requirement": "^2.1.4",
+   "toNode": 293
+  },
+  {
+   "fromNode": 251,
+   "requirement": "2 || 3 || 4 || 5",
+   "toNode": 294
+  },
+  {
+   "fromNode": 251,
+   "requirement": "^3.0.1",
+   "toNode": 295
+  },
+  {
+   "fromNode": 252,
+   "requirement": "^4.1.2",
+   "toNode": 41
+  },
+  {
+   "fromNode": 252,
+   "requirement": "^2.0.0",
+   "toNode": 249
+  },
+  {
+   "fromNode": 252,
+   "requirement": "^2.0.0",
+   "toNode": 291
+  },
+  {
+   "fromNode": 254,
+   "requirement": "1",
+   "toNode": 120
+  },
+  {
+   "fromNode": 254,
+   "requirement": "~0.10.14",
+   "toNode": 121
+  },
+  {
+   "fromNode": 255,
+   "requirement": "^1.0.0",
+   "toNode": 296
+  },
+  {
+   "fromNode": 255,
+   "requirement": "0.0.1",
+   "toNode": 297
+  },
+  {
+   "fromNode": 260,
+   "requirement": "^1.0.0",
+   "toNode": 133
+  },
+  {
+   "fromNode": 260,
+   "requirement": "^1.0.1",
+   "toNode": 298
+  },
+  {
+   "fromNode": 263,
+   "requirement": "^2.0.3",
+   "toNode": 244
+  },
+  {
+   "fromNode": 264,
+   "requirement": "^2.0.0",
+   "toNode": 244
+  },
+  {
+   "fromNode": 265,
+   "requirement": "^1.0.2",
+   "toNode": 263
+  },
+  {
+   "fromNode": 265,
+   "requirement": "^1.0.1",
+   "toNode": 264
+  },
+  {
+   "fromNode": 266,
+   "requirement": "^0.1.0",
+   "toNode": 277
+  },
+  {
+   "fromNode": 267,
+   "requirement": "^0.1.0",
+   "toNode": 234
+  },
+  {
+   "fromNode": 270,
+   "requirement": "^3.0.1",
+   "toNode": 21
+  },
+  {
+   "fromNode": 270,
+   "requirement": "^2.0.6",
+   "toNode": 77
+  },
+  {
+   "fromNode": 270,
+   "requirement": "^1.2.1",
+   "toNode": 272
+  },
+  {
+   "fromNode": 270,
+   "requirement": "^1.0.0",
+   "toNode": 299
+  },
+  {
+   "fromNode": 270,
+   "requirement": "^1.0.0",
+   "toNode": 300
+  },
+  {
+   "fromNode": 270,
+   "requirement": "^2.0.0",
+   "toNode": 301
+  },
+  {
+   "fromNode": 270,
+   "requirement": "^0.3.0",
+   "toNode": 302
+  },
+  {
+   "fromNode": 270,
+   "requirement": "^1.0.0",
+   "toNode": 303
+  },
+  {
+   "fromNode": 270,
+   "requirement": "^1.0.0",
+   "toNode": 304
+  },
+  {
+   "fromNode": 271,
+   "requirement": "^3.0.0",
+   "toNode": 21
+  },
+  {
+   "fromNode": 271,
+   "requirement": "^3.1.0",
+   "toNode": 305
+  },
+  {
+   "fromNode": 271,
+   "requirement": "^0.2.5",
+   "toNode": 306
+  },
+  {
+   "fromNode": 271,
+   "requirement": "^0.1.1",
+   "toNode": 307
+  },
+  {
+   "fromNode": 273,
+   "requirement": "^1.0.0",
+   "toNode": 308
+  },
+  {
+   "fromNode": 274,
+   "requirement": "^1.0.2",
+   "toNode": 178
+  },
+  {
+   "fromNode": 274,
+   "requirement": "^1.0.1",
+   "toNode": 309
+  },
+  {
+   "fromNode": 277,
+   "requirement": "^1.0.1",
+   "toNode": 263
+  },
+  {
+   "fromNode": 277,
+   "requirement": "^1.0.1",
+   "toNode": 264
+  },
+  {
+   "fromNode": 283,
+   "requirement": "^1.1.5",
+   "toNode": 143
+  },
+  {
+   "fromNode": 284,
+   "requirement": "^1.0.2",
+   "toNode": 263
+  },
+  {
+   "fromNode": 284,
+   "requirement": "^1.0.1",
+   "toNode": 264
+  },
+  {
+   "fromNode": 285,
+   "requirement": "^1.1.5",
+   "toNode": 143
+  },
+  {
+   "fromNode": 286,
+   "requirement": "^1.0.1",
+   "toNode": 97
+  },
+  {
+   "fromNode": 286,
+   "requirement": "^2.0.2",
+   "toNode": 183
+  },
+  {
+   "fromNode": 286,
+   "requirement": "^1.0.1",
+   "toNode": 192
+  },
+  {
+   "fromNode": 286,
+   "requirement": "^1.3.4",
+   "toNode": 310
+  },
+  {
+   "fromNode": 286,
+   "requirement": "^1.2.14",
+   "toNode": 311
+  },
+  {
+   "fromNode": 290,
+   "requirement": "^1.2.0",
+   "toNode": 312
+  },
+  {
+   "fromNode": 292,
+   "requirement": "^0.2.0",
+   "toNode": 144
+  },
+  {
+   "fromNode": 295,
+   "requirement": "^3.0.0",
+   "toNode": 313
+  },
+  {
+   "fromNode": 295,
+   "requirement": "^3.0.0",
+   "toNode": 314
+  },
+  {
+   "fromNode": 298,
+   "requirement": "^1.3.0",
+   "toNode": 185
+  },
+  {
+   "fromNode": 298,
+   "requirement": "^1.0.1",
+   "toNode": 211
+  },
+  {
+   "fromNode": 298,
+   "requirement": "^1.2.0",
+   "toNode": 261
+  },
+  {
+   "fromNode": 299,
+   "requirement": "^1.0.0",
+   "toNode": 315
+  },
+  {
+   "fromNode": 299,
+   "requirement": "^1.0.0",
+   "toNode": 316
+  },
+  {
+   "fromNode": 300,
+   "requirement": "^3.0.0",
+   "toNode": 21
+  },
+  {
+   "fromNode": 300,
+   "requirement": "^2.0.6",
+   "toNode": 77
+  },
+  {
+   "fromNode": 300,
+   "requirement": "^1.0.0",
+   "toNode": 317
+  },
+  {
+   "fromNode": 301,
+   "requirement": "^2.0.3",
+   "toNode": 91
+  },
+  {
+   "fromNode": 301,
+   "requirement": "^3.0.1",
+   "toNode": 171
+  },
+  {
+   "fromNode": 301,
+   "requirement": "^0.1.1",
+   "toNode": 234
+  },
+  {
+   "fromNode": 301,
+   "requirement": "^2.0.1",
+   "toNode": 318
+  },
+  {
+   "fromNode": 302,
+   "requirement": "^3.0.2",
+   "toNode": 319
+  },
+  {
+   "fromNode": 303,
+   "requirement": "^2.0.6",
+   "toNode": 77
+  },
+  {
+   "fromNode": 303,
+   "requirement": "^0.1.1",
+   "toNode": 234
+  },
+  {
+   "fromNode": 303,
+   "requirement": "^2.0.1",
+   "toNode": 301
+  },
+  {
+   "fromNode": 303,
+   "requirement": "^3.1.0",
+   "toNode": 305
+  },
+  {
+   "fromNode": 304,
+   "requirement": "^3.0.0",
+   "toNode": 21
+  },
+  {
+   "fromNode": 304,
+   "requirement": "^0.3.1",
+   "toNode": 320
+  },
+  {
+   "fromNode": 306,
+   "requirement": "^0.1.0",
+   "toNode": 277
+  },
+  {
+   "fromNode": 307,
+   "requirement": "^0.2.5",
+   "toNode": 321
+  },
+  {
+   "fromNode": 307,
+   "requirement": "^0.1.0",
+   "toNode": 322
+  },
+  {
+   "fromNode": 308,
+   "requirement": "^1.0.2",
+   "toNode": 263
+  },
+  {
+   "fromNode": 308,
+   "requirement": "^1.0.1",
+   "toNode": 264
+  },
+  {
+   "fromNode": 309,
+   "requirement": "^2.0.4",
+   "toNode": 91
+  },
+  {
+   "fromNode": 311,
+   "requirement": "^2.0.0",
+   "toNode": 323
+  },
+  {
+   "fromNode": 312,
+   "requirement": "^0.2.1",
+   "toNode": 324
+  },
+  {
+   "fromNode": 313,
+   "requirement": "^3.0.0",
+   "toNode": 314
+  },
+  {
+   "fromNode": 313,
+   "requirement": "^3.0.0",
+   "toNode": 325
+  },
+  {
+   "fromNode": 314,
+   "requirement": "^3.0.0",
+   "toNode": 325
+  },
+  {
+   "fromNode": 314,
+   "requirement": "^2.1.0",
+   "toNode": 326
+  },
+  {
+   "fromNode": 315,
+   "requirement": "^1.0.0",
+   "toNode": 316
+  },
+  {
+   "fromNode": 316,
+   "requirement": "^3.0.0",
+   "toNode": 21
+  },
+  {
+   "fromNode": 317,
+   "requirement": "^3.0.0",
+   "toNode": 236
+  },
+  {
+   "fromNode": 317,
+   "requirement": "^4.0.0",
+   "toNode": 327
+  },
+  {
+   "fromNode": 318,
+   "requirement": "^0.1.0",
+   "toNode": 234
+  },
+  {
+   "fromNode": 319,
+   "requirement": "^1.1.5",
+   "toNode": 143
+  },
+  {
+   "fromNode": 320,
+   "requirement": "^2.0.3",
+   "toNode": 77
+  },
+  {
+   "fromNode": 320,
+   "requirement": "^0.1.4",
+   "toNode": 328
+  },
+  {
+   "fromNode": 320,
+   "requirement": "^2.0.0",
+   "toNode": 329
+  },
+  {
+   "fromNode": 321,
+   "requirement": "^0.1.0",
+   "toNode": 277
+  },
+  {
+   "fromNode": 322,
+   "requirement": "^0.1.0",
+   "toNode": 330
+  },
+  {
+   "fromNode": 322,
+   "requirement": "^0.2.5",
+   "toNode": 331
+  },
+  {
+   "fromNode": 322,
+   "requirement": "^3.0.3",
+   "toNode": 332
+  },
+  {
+   "fromNode": 327,
+   "requirement": "^1.1.5",
+   "toNode": 143
+  },
+  {
+   "fromNode": 329,
+   "requirement": "1.0.0",
+   "toNode": 139
+  },
+  {
+   "fromNode": 331,
+   "requirement": "^0.1.0",
+   "toNode": 277
+  },
+  {
+   "fromNode": 332,
+   "requirement": "^1.1.5",
+   "toNode": 143
+  }
+ ],
+ "error": "",
+ "nodes": [
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "SELF",
+   "versionKey": {
+    "name": "gulp",
+    "system": "NPM",
+    "version": "4.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "DIRECT",
+   "versionKey": {
+    "name": "glob-watcher",
+    "system": "NPM",
+    "version": "5.0.5"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "DIRECT",
+   "versionKey": {
+    "name": "gulp-cli",
+    "system": "NPM",
+    "version": "2.3.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "DIRECT",
+   "versionKey": {
+    "name": "undertaker",
+    "system": "NPM",
+    "version": "1.3.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "DIRECT",
+   "versionKey": {
+    "name": "vinyl-fs",
+    "system": "NPM",
+    "version": "3.0.3"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "anymatch",
+    "system": "NPM",
+    "version": "2.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "async-done",
+    "system": "NPM",
+    "version": "1.3.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "chokidar",
+    "system": "NPM",
+    "version": "2.1.8"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-negated-glob",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "just-debounce",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "normalize-path",
+    "system": "NPM",
+    "version": "3.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "object.defaults",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "ansi-colors",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "archy",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "array-sort",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "color-support",
+    "system": "NPM",
+    "version": "1.1.3"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "concat-stream",
+    "system": "NPM",
+    "version": "1.6.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "copy-props",
+    "system": "NPM",
+    "version": "2.0.5"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "fancy-log",
+    "system": "NPM",
+    "version": "1.3.3"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "gulplog",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "interpret",
+    "system": "NPM",
+    "version": "1.4.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "isobject",
+    "system": "NPM",
+    "version": "3.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "liftoff",
+    "system": "NPM",
+    "version": "3.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "matchdep",
+    "system": "NPM",
+    "version": "2.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "mute-stdout",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "pretty-hrtime",
+    "system": "NPM",
+    "version": "1.0.3"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "replace-homedir",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "semver-greatest-satisfied-range",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "v8flags",
+    "system": "NPM",
+    "version": "3.2.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "yargs",
+    "system": "NPM",
+    "version": "7.1.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "arr-flatten",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "arr-map",
+    "system": "NPM",
+    "version": "2.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "bach",
+    "system": "NPM",
+    "version": "1.2.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "collection-map",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "es6-weak-map",
+    "system": "NPM",
+    "version": "2.0.3"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "fast-levenshtein",
+    "system": "NPM",
+    "version": "1.1.4"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "last-run",
+    "system": "NPM",
+    "version": "1.1.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "object.reduce",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "undertaker-registry",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "fs-mkdirp-stream",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "glob-stream",
+    "system": "NPM",
+    "version": "6.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "graceful-fs",
+    "system": "NPM",
+    "version": "4.2.11"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-valid-glob",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "lazystream",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "lead",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "object.assign",
+    "system": "NPM",
+    "version": "4.1.7"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "pumpify",
+    "system": "NPM",
+    "version": "1.5.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "readable-stream",
+    "system": "NPM",
+    "version": "2.3.8"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "remove-bom-buffer",
+    "system": "NPM",
+    "version": "3.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "remove-bom-stream",
+    "system": "NPM",
+    "version": "1.2.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "resolve-options",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "through2",
+    "system": "NPM",
+    "version": "2.0.5"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "to-through",
+    "system": "NPM",
+    "version": "2.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "value-or-function",
+    "system": "NPM",
+    "version": "3.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "vinyl",
+    "system": "NPM",
+    "version": "2.2.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "vinyl-sourcemap",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "micromatch",
+    "system": "NPM",
+    "version": "3.1.10"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "normalize-path",
+    "system": "NPM",
+    "version": "2.1.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "end-of-stream",
+    "system": "NPM",
+    "version": "1.4.5"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "once",
+    "system": "NPM",
+    "version": "1.4.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "process-nextick-args",
+    "system": "NPM",
+    "version": "2.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "stream-exhaust",
+    "system": "NPM",
+    "version": "1.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "async-each",
+    "system": "NPM",
+    "version": "1.0.6"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "braces",
+    "system": "NPM",
+    "version": "2.3.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "fsevents",
+    "system": "NPM",
+    "version": "1.2.13"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "glob-parent",
+    "system": "NPM",
+    "version": "3.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "inherits",
+    "system": "NPM",
+    "version": "2.0.4"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-binary-path",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-glob",
+    "system": "NPM",
+    "version": "4.0.3"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "path-is-absolute",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "readdirp",
+    "system": "NPM",
+    "version": "2.2.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "upath",
+    "system": "NPM",
+    "version": "1.2.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "array-each",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "array-slice",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "for-own",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "ansi-wrap",
+    "system": "NPM",
+    "version": "0.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "default-compare",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "get-value",
+    "system": "NPM",
+    "version": "2.0.6"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "kind-of",
+    "system": "NPM",
+    "version": "5.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "buffer-from",
+    "system": "NPM",
+    "version": "1.1.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "typedarray",
+    "system": "NPM",
+    "version": "0.0.6"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "each-props",
+    "system": "NPM",
+    "version": "1.3.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-plain-object",
+    "system": "NPM",
+    "version": "5.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "ansi-gray",
+    "system": "NPM",
+    "version": "0.1.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "parse-node-version",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "time-stamp",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "glogg",
+    "system": "NPM",
+    "version": "1.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "extend",
+    "system": "NPM",
+    "version": "3.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "findup-sync",
+    "system": "NPM",
+    "version": "3.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "fined",
+    "system": "NPM",
+    "version": "1.2.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "flagged-respawn",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-plain-object",
+    "system": "NPM",
+    "version": "2.0.4"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "object.map",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "rechoir",
+    "system": "NPM",
+    "version": "0.6.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "resolve",
+    "system": "NPM",
+    "version": "1.22.12"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "findup-sync",
+    "system": "NPM",
+    "version": "2.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "stack-trace",
+    "system": "NPM",
+    "version": "0.0.10"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "homedir-polyfill",
+    "system": "NPM",
+    "version": "1.0.3"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-absolute",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "remove-trailing-separator",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "sver-compat",
+    "system": "NPM",
+    "version": "1.5.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "camelcase",
+    "system": "NPM",
+    "version": "3.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "cliui",
+    "system": "NPM",
+    "version": "3.2.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "decamelize",
+    "system": "NPM",
+    "version": "1.2.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "get-caller-file",
+    "system": "NPM",
+    "version": "1.0.3"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "os-locale",
+    "system": "NPM",
+    "version": "1.4.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "read-pkg-up",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "require-directory",
+    "system": "NPM",
+    "version": "2.1.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "require-main-filename",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "set-blocking",
+    "system": "NPM",
+    "version": "2.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "string-width",
+    "system": "NPM",
+    "version": "1.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "which-module",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "y18n",
+    "system": "NPM",
+    "version": "3.2.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "yargs-parser",
+    "system": "NPM",
+    "version": "5.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "make-iterator",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "arr-filter",
+    "system": "NPM",
+    "version": "1.1.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "array-initial",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "array-last",
+    "system": "NPM",
+    "version": "1.3.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "async-settle",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "now-and-later",
+    "system": "NPM",
+    "version": "2.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "d",
+    "system": "NPM",
+    "version": "1.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "es5-ext",
+    "system": "NPM",
+    "version": "0.10.64"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "es6-iterator",
+    "system": "NPM",
+    "version": "2.0.3"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "es6-symbol",
+    "system": "NPM",
+    "version": "3.1.4"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "default-resolution",
+    "system": "NPM",
+    "version": "2.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "glob",
+    "system": "NPM",
+    "version": "7.2.3"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "ordered-read-streams",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "to-absolute-glob",
+    "system": "NPM",
+    "version": "2.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "unique-stream",
+    "system": "NPM",
+    "version": "2.4.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "flush-write-stream",
+    "system": "NPM",
+    "version": "1.1.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "call-bind",
+    "system": "NPM",
+    "version": "1.0.9"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "call-bound",
+    "system": "NPM",
+    "version": "1.0.4"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "define-properties",
+    "system": "NPM",
+    "version": "1.2.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "es-object-atoms",
+    "system": "NPM",
+    "version": "1.1.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "has-symbols",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "object-keys",
+    "system": "NPM",
+    "version": "1.1.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "duplexify",
+    "system": "NPM",
+    "version": "3.7.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "pump",
+    "system": "NPM",
+    "version": "2.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "core-util-is",
+    "system": "NPM",
+    "version": "1.0.3"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "isarray",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "safe-buffer",
+    "system": "NPM",
+    "version": "5.1.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "string_decoder",
+    "system": "NPM",
+    "version": "1.1.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "util-deprecate",
+    "system": "NPM",
+    "version": "1.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-buffer",
+    "system": "NPM",
+    "version": "1.1.6"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-utf8",
+    "system": "NPM",
+    "version": "0.2.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "xtend",
+    "system": "NPM",
+    "version": "4.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "clone",
+    "system": "NPM",
+    "version": "2.1.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "clone-buffer",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "clone-stats",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "cloneable-readable",
+    "system": "NPM",
+    "version": "1.1.3"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "replace-ext",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "append-buffer",
+    "system": "NPM",
+    "version": "1.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "convert-source-map",
+    "system": "NPM",
+    "version": "1.9.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "normalize-path",
+    "system": "NPM",
+    "version": "2.1.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "arr-diff",
+    "system": "NPM",
+    "version": "4.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "array-unique",
+    "system": "NPM",
+    "version": "0.3.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "define-property",
+    "system": "NPM",
+    "version": "2.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "extend-shallow",
+    "system": "NPM",
+    "version": "3.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "extglob",
+    "system": "NPM",
+    "version": "2.0.4"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "fragment-cache",
+    "system": "NPM",
+    "version": "0.2.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "kind-of",
+    "system": "NPM",
+    "version": "6.0.3"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "nanomatch",
+    "system": "NPM",
+    "version": "1.2.13"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "object.pick",
+    "system": "NPM",
+    "version": "1.3.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "regex-not",
+    "system": "NPM",
+    "version": "1.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "snapdragon",
+    "system": "NPM",
+    "version": "0.8.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "to-regex",
+    "system": "NPM",
+    "version": "3.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "wrappy",
+    "system": "NPM",
+    "version": "1.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "extend-shallow",
+    "system": "NPM",
+    "version": "2.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "fill-range",
+    "system": "NPM",
+    "version": "4.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "repeat-element",
+    "system": "NPM",
+    "version": "1.1.4"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "snapdragon-node",
+    "system": "NPM",
+    "version": "2.1.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "split-string",
+    "system": "NPM",
+    "version": "3.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "bindings",
+    "system": "NPM",
+    "version": "1.5.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "nan",
+    "system": "NPM",
+    "version": "2.28.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-glob",
+    "system": "NPM",
+    "version": "3.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "path-dirname",
+    "system": "NPM",
+    "version": "1.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "binary-extensions",
+    "system": "NPM",
+    "version": "1.13.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-extglob",
+    "system": "NPM",
+    "version": "2.1.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "for-in",
+    "system": "NPM",
+    "version": "1.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "kind-of",
+    "system": "NPM",
+    "version": "5.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "sparkles",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "detect-file",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "resolve-dir",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "expand-tilde",
+    "system": "NPM",
+    "version": "2.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "parse-filepath",
+    "system": "NPM",
+    "version": "1.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "es-errors",
+    "system": "NPM",
+    "version": "1.3.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-core-module",
+    "system": "NPM",
+    "version": "2.16.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "path-parse",
+    "system": "NPM",
+    "version": "1.0.7"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "supports-preserve-symlinks-flag",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-glob",
+    "system": "NPM",
+    "version": "3.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "parse-passwd",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-relative",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-windows",
+    "system": "NPM",
+    "version": "1.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "strip-ansi",
+    "system": "NPM",
+    "version": "3.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "wrap-ansi",
+    "system": "NPM",
+    "version": "2.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "lcid",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "find-up",
+    "system": "NPM",
+    "version": "1.1.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "read-pkg",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "code-point-at",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-fullwidth-code-point",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-number",
+    "system": "NPM",
+    "version": "4.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-number",
+    "system": "NPM",
+    "version": "4.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "type",
+    "system": "NPM",
+    "version": "2.7.3"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "esniff",
+    "system": "NPM",
+    "version": "2.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "next-tick",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "ext",
+    "system": "NPM",
+    "version": "1.7.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "fs.realpath",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "inflight",
+    "system": "NPM",
+    "version": "1.0.6"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "minimatch",
+    "system": "NPM",
+    "version": "3.1.5"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "json-stable-stringify-without-jsonify",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "through2-filter",
+    "system": "NPM",
+    "version": "3.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "call-bind-apply-helpers",
+    "system": "NPM",
+    "version": "1.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "es-define-property",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "get-intrinsic",
+    "system": "NPM",
+    "version": "1.3.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "set-function-length",
+    "system": "NPM",
+    "version": "1.2.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "define-data-property",
+    "system": "NPM",
+    "version": "1.1.4"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "has-property-descriptors",
+    "system": "NPM",
+    "version": "1.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "stream-shift",
+    "system": "NPM",
+    "version": "1.0.3"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "buffer-equal",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-descriptor",
+    "system": "NPM",
+    "version": "1.0.4"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "assign-symbols",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-extendable",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "define-property",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "expand-brackets",
+    "system": "NPM",
+    "version": "2.1.4"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "extend-shallow",
+    "system": "NPM",
+    "version": "2.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "map-cache",
+    "system": "NPM",
+    "version": "0.2.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "safe-regex",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "base",
+    "system": "NPM",
+    "version": "0.11.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "debug",
+    "system": "NPM",
+    "version": "2.6.9"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "define-property",
+    "system": "NPM",
+    "version": "0.2.5"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "extend-shallow",
+    "system": "NPM",
+    "version": "2.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "source-map",
+    "system": "NPM",
+    "version": "0.5.7"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "source-map-resolve",
+    "system": "NPM",
+    "version": "0.5.3"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "use",
+    "system": "NPM",
+    "version": "3.1.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-extendable",
+    "system": "NPM",
+    "version": "0.1.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "extend-shallow",
+    "system": "NPM",
+    "version": "2.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-number",
+    "system": "NPM",
+    "version": "3.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "repeat-string",
+    "system": "NPM",
+    "version": "1.6.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "to-regex-range",
+    "system": "NPM",
+    "version": "2.1.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "define-property",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "snapdragon-util",
+    "system": "NPM",
+    "version": "3.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "file-uri-to-path",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "global-modules",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "path-root",
+    "system": "NPM",
+    "version": "0.1.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "hasown",
+    "system": "NPM",
+    "version": "2.0.4"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-unc-path",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "ansi-regex",
+    "system": "NPM",
+    "version": "2.1.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "invert-kv",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "path-exists",
+    "system": "NPM",
+    "version": "2.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "pinkie-promise",
+    "system": "NPM",
+    "version": "2.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "load-json-file",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "normalize-package-data",
+    "system": "NPM",
+    "version": "2.5.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "path-type",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "number-is-nan",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "event-emitter",
+    "system": "NPM",
+    "version": "0.3.5"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "brace-expansion",
+    "system": "NPM",
+    "version": "1.1.18"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "function-bind",
+    "system": "NPM",
+    "version": "1.1.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "async-function",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "async-generator-function",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "generator-function",
+    "system": "NPM",
+    "version": "2.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "get-proto",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "gopd",
+    "system": "NPM",
+    "version": "1.2.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "math-intrinsics",
+    "system": "NPM",
+    "version": "1.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-accessor-descriptor",
+    "system": "NPM",
+    "version": "1.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-data-descriptor",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-descriptor",
+    "system": "NPM",
+    "version": "1.0.4"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "define-property",
+    "system": "NPM",
+    "version": "0.2.5"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "extend-shallow",
+    "system": "NPM",
+    "version": "2.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "posix-character-classes",
+    "system": "NPM",
+    "version": "0.1.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "ret",
+    "system": "NPM",
+    "version": "0.1.15"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "cache-base",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "class-utils",
+    "system": "NPM",
+    "version": "0.3.6"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "component-emitter",
+    "system": "NPM",
+    "version": "1.3.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "define-property",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "mixin-deep",
+    "system": "NPM",
+    "version": "1.3.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "pascalcase",
+    "system": "NPM",
+    "version": "0.1.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "ms",
+    "system": "NPM",
+    "version": "2.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-descriptor",
+    "system": "NPM",
+    "version": "0.1.8"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "atob",
+    "system": "NPM",
+    "version": "2.1.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "decode-uri-component",
+    "system": "NPM",
+    "version": "0.2.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "resolve-url",
+    "system": "NPM",
+    "version": "0.2.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "source-map-url",
+    "system": "NPM",
+    "version": "0.4.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "urix",
+    "system": "NPM",
+    "version": "0.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "kind-of",
+    "system": "NPM",
+    "version": "3.2.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-descriptor",
+    "system": "NPM",
+    "version": "1.0.4"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "kind-of",
+    "system": "NPM",
+    "version": "3.2.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "global-prefix",
+    "system": "NPM",
+    "version": "1.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "path-root-regex",
+    "system": "NPM",
+    "version": "0.1.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "unc-path-regex",
+    "system": "NPM",
+    "version": "0.1.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "pinkie",
+    "system": "NPM",
+    "version": "2.0.4"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "parse-json",
+    "system": "NPM",
+    "version": "2.2.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "pify",
+    "system": "NPM",
+    "version": "2.3.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "strip-bom",
+    "system": "NPM",
+    "version": "2.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "hosted-git-info",
+    "system": "NPM",
+    "version": "2.8.9"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "semver",
+    "system": "NPM",
+    "version": "5.7.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "validate-npm-package-license",
+    "system": "NPM",
+    "version": "3.0.4"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "balanced-match",
+    "system": "NPM",
+    "version": "1.0.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "concat-map",
+    "system": "NPM",
+    "version": "0.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "dunder-proto",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "collection-visit",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "has-value",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "set-value",
+    "system": "NPM",
+    "version": "2.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "to-object-path",
+    "system": "NPM",
+    "version": "0.3.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "union-value",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "unset-value",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "arr-union",
+    "system": "NPM",
+    "version": "3.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "define-property",
+    "system": "NPM",
+    "version": "0.2.5"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "static-extend",
+    "system": "NPM",
+    "version": "0.1.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-descriptor",
+    "system": "NPM",
+    "version": "1.0.4"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-extendable",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "ini",
+    "system": "NPM",
+    "version": "1.3.8"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "which",
+    "system": "NPM",
+    "version": "1.3.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "error-ex",
+    "system": "NPM",
+    "version": "1.3.4"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "spdx-correct",
+    "system": "NPM",
+    "version": "3.2.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "spdx-expression-parse",
+    "system": "NPM",
+    "version": "3.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "map-visit",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "object-visit",
+    "system": "NPM",
+    "version": "1.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "has-values",
+    "system": "NPM",
+    "version": "1.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "extend-shallow",
+    "system": "NPM",
+    "version": "2.0.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "kind-of",
+    "system": "NPM",
+    "version": "3.2.2"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "has-value",
+    "system": "NPM",
+    "version": "0.3.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "define-property",
+    "system": "NPM",
+    "version": "0.2.5"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "object-copy",
+    "system": "NPM",
+    "version": "0.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "isexe",
+    "system": "NPM",
+    "version": "2.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "is-arrayish",
+    "system": "NPM",
+    "version": "0.2.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "spdx-license-ids",
+    "system": "NPM",
+    "version": "3.0.23"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "spdx-exceptions",
+    "system": "NPM",
+    "version": "2.5.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "kind-of",
+    "system": "NPM",
+    "version": "4.0.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "has-values",
+    "system": "NPM",
+    "version": "0.1.4"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "isobject",
+    "system": "NPM",
+    "version": "2.1.0"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "copy-descriptor",
+    "system": "NPM",
+    "version": "0.1.1"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "define-property",
+    "system": "NPM",
+    "version": "0.2.5"
+   }
+  },
+  {
+   "bundled": false,
+   "errors": [],
+   "relation": "INDIRECT",
+   "versionKey": {
+    "name": "kind-of",
+    "system": "NPM",
+    "version": "3.2.2"
+   }
+  }
+ ]
+}
