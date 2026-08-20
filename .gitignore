@@ -1,0 +1,62 @@
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# --- Node / Vite ----------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.tsbuildinfo
+
+# The demo runs the Vite dev server (see start_demo.sh), so the built bundle is
+# not needed to reproduce anything. Its sourcemap also embeds node_modules
+# sources. Build it locally with `npm run build`.
+ui/dist/
+.vite/
+
+# --- Environment and credentials ------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+.npmrc
+.netrc
+secrets/
+credentials.json
+
+# --- HydraDB / Docker local state -----------------------------------------
+hydradb-data/
+*.log
+
+# --- Playwright / browser ------------------------------------------------
+playwright-report/
+test-results/
+.playwright/
+
+# --- Editor and OS --------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Local agent tool configuration: contains absolute paths from the machine it
+# was written on.
+.claude/
