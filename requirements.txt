@@ -1,0 +1,9 @@
+# Dependencies are declared in pyproject.toml. Install the project instead:
+#
+#     pip install -e .            # runtime
+#     pip install -e ".[test]"    # runtime + pytest
+#
+# This file is kept only so an existing `pip install -r requirements.txt`
+# habit still works; it must stay in step with pyproject.toml.
+neo4j>=5.0
+pytest>=8.0
